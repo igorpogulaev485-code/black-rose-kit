@@ -50,9 +50,10 @@ export function GearLayers() {
 
   const plates = bySlot(catalog, 'plate_carrier');
   const belts = bySlot(catalog, 'belt');
+  // 3 open + 3 closed (closed clear/smoke + mesh as closed-style)
   const goggles = [
-    ...bySlot(catalog, 'goggles_closed'),
     ...bySlot(catalog, 'goggles_open'),
+    ...bySlot(catalog, 'goggles_closed'),
     ...bySlot(catalog, 'goggles_mesh'),
   ];
   const gloves = bySlot(catalog, 'gloves');

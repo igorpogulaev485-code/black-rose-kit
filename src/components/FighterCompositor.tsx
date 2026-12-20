@@ -6,6 +6,7 @@ import {
   STUDIO_STAGE_BG,
   UNIFORM_LABEL,
   getGaitersOverlayUrl,
+  getGogglesOverlayUrl,
   headwearOverlayUrl,
   studioKitKind,
   studioRenderUrl,
@@ -33,10 +34,20 @@ const CARRIER_OPTIONS: CarrierKind[] = [
 ];
 const VIEW_SIDES: ViewSide[] = ['front', 'back'];
 
+const GOGGLES_OVERLAY_SLUGS = [
+  'ochki-pmx-g-4610st',
+  'ochki-pmx-g-4680s-smoke',
+  'ochki-pmx-g-4630s-yellow',
+  'ochki-amparo-premium-dual',
+  'ochki-tactical-closed-smoke',
+  'ochki-pmx-gb27wmd-setka',
+] as const;
+
 /**
- * Studio-grade fighter stage: base PNG + optional headwear / gaiters overlays.
+ * Studio-grade fighter stage: base PNG + gaiters / headwear / goggles overlays.
  * Smooth crossfade when side, uniform, carrier, or gear color changes.
  * Overlay swaps stay pixel-aligned with no layout shift.
+ * Stack order: base < gaiters < headwear < goggles.
  */
 export function FighterCompositor() {
   const kit = useKitStore((s) => s.kit);
@@ -52,6 +63,7 @@ export function FighterCompositor() {
   const gaitersUrl = kit.gaiters
     ? getGaitersOverlayUrl(kit.uniform, gearColor, side)
     : null;
+  const gogglesUrl = getGogglesOverlayUrl(kit.gogglesSlug, side);
   const kind = studioKitKind(kit.carrier);
 
   const [shown, setShown] = useState(url);
@@ -60,6 +72,8 @@ export function FighterCompositor() {
   const [pendingOverlay, setPendingOverlay] = useState<string | null>(null);
   const [shownGaiters, setShownGaiters] = useState<string | null>(gaitersUrl);
   const [pendingGaiters, setPendingGaiters] = useState<string | null>(null);
+  const [shownGoggles, setShownGoggles] = useState<string | null>(gogglesUrl);
+  const [pendingGoggles, setPendingGoggles] = useState<string | null>(null);
 
   useEffect(() => {
     if (url === shown || url === next) return;
@@ -114,6 +128,16 @@ export function FighterCompositor() {
     }
   }, [gearColor]);
 
+  // Preload all 6 front goggles overlays once.
+  useEffect(() => {
+    for (const slug of GOGGLES_OVERLAY_SLUGS) {
+      const preloadUrl = getGogglesOverlayUrl(slug, 'front');
+      if (!preloadUrl) continue;
+      const img = new Image();
+      img.src = preloadUrl;
+    }
+  }, []);
+
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
       setPendingOverlay(null);
@@ -140,11 +164,24 @@ export function FighterCompositor() {
     setPendingGaiters(gaitersUrl);
   }, [gaitersUrl, shownGaiters]);
 
+  useEffect(() => {
+    if (gogglesUrl === shownGoggles) {
+      setPendingGoggles(null);
+      return;
+    }
+    if (gogglesUrl === null) {
+      setShownGoggles(null);
+      setPendingGoggles(null);
+      return;
+    }
+    setPendingGoggles(gogglesUrl);
+  }, [gogglesUrl, shownGoggles]);
+
   return (
     <div
       className="fighter-stage studio-stage"
       role="img"
-      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
+      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''}${kit.gogglesSlug ? ' · очки' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
       style={{ background: STUDIO_STAGE_BG }}
     >
       <img className="studio-render is-base" src={shown} alt="" draggable={false} />
@@ -159,6 +196,26 @@ export function FighterCompositor() {
               setShown(next);
               setNext(null);
             }, 180);
+          }}
+        />
+      )}
+      {shownGaiters && (
+        <img
+          className="studio-render studio-gaiters-overlay"
+          src={shownGaiters}
+          alt=""
+          draggable={false}
+        />
+      )}
+      {pendingGaiters && pendingGaiters !== shownGaiters && (
+        <img
+          className="studio-render studio-gaiters-overlay is-incoming"
+          src={pendingGaiters}
+          alt=""
+          draggable={false}
+          onLoad={() => {
+            setShownGaiters(pendingGaiters);
+            setPendingGaiters(null);
           }}
         />
       )}
@@ -182,23 +239,23 @@ export function FighterCompositor() {
           }}
         />
       )}
-      {shownGaiters && (
+      {shownGoggles && (
         <img
-          className="studio-render studio-gaiters-overlay"
-          src={shownGaiters}
+          className="studio-render studio-goggles-overlay"
+          src={shownGoggles}
           alt=""
           draggable={false}
         />
       )}
-      {pendingGaiters && pendingGaiters !== shownGaiters && (
+      {pendingGoggles && pendingGoggles !== shownGoggles && (
         <img
-          className="studio-render studio-gaiters-overlay is-incoming"
-          src={pendingGaiters}
+          className="studio-render studio-goggles-overlay is-incoming"
+          src={pendingGoggles}
           alt=""
           draggable={false}
           onLoad={() => {
-            setShownGaiters(pendingGaiters);
-            setPendingGaiters(null);
+            setShownGoggles(pendingGoggles);
+            setPendingGoggles(null);
           }}
         />
       )}
