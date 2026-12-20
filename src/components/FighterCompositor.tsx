@@ -6,6 +6,7 @@ import {
   STUDIO_STAGE_BG,
   UNIFORM_LABEL,
   getGaitersOverlayUrl,
+  getGlovesOverlayUrl,
   getGogglesOverlayUrl,
   headwearOverlayUrl,
   studioKitKind,
@@ -43,11 +44,17 @@ const GOGGLES_OVERLAY_SLUGS = [
   'ochki-pmx-gb27wmd-setka',
 ] as const;
 
+const GLOVES_OVERLAY_SLUGS = [
+  'gloves-olive-knuckle',
+  'gloves-force-time',
+  'gloves-mechanix-fastfit',
+] as const;
+
 /**
- * Studio-grade fighter stage: base PNG + gaiters / headwear / goggles overlays.
+ * Studio-grade fighter stage: base PNG + gaiters / gloves / headwear / goggles.
  * Smooth crossfade when side, uniform, carrier, or gear color changes.
  * Overlay swaps stay pixel-aligned with no layout shift.
- * Stack order: base < gaiters < headwear < goggles.
+ * Stack order: base < gaiters ≈ gloves < headwear < goggles.
  */
 export function FighterCompositor() {
   const kit = useKitStore((s) => s.kit);
@@ -63,6 +70,7 @@ export function FighterCompositor() {
   const gaitersUrl = kit.gaiters
     ? getGaitersOverlayUrl(kit.uniform, gearColor, side)
     : null;
+  const glovesUrl = getGlovesOverlayUrl(kit.glovesSlug, side);
   const gogglesUrl = getGogglesOverlayUrl(kit.gogglesSlug, side);
   const kind = studioKitKind(kit.carrier);
 
@@ -72,6 +80,8 @@ export function FighterCompositor() {
   const [pendingOverlay, setPendingOverlay] = useState<string | null>(null);
   const [shownGaiters, setShownGaiters] = useState<string | null>(gaitersUrl);
   const [pendingGaiters, setPendingGaiters] = useState<string | null>(null);
+  const [shownGloves, setShownGloves] = useState<string | null>(glovesUrl);
+  const [pendingGloves, setPendingGloves] = useState<string | null>(null);
   const [shownGoggles, setShownGoggles] = useState<string | null>(gogglesUrl);
   const [pendingGoggles, setPendingGoggles] = useState<string | null>(null);
 
@@ -138,6 +148,18 @@ export function FighterCompositor() {
     }
   }, []);
 
+  // Preload all 3 gloves models × both sides once.
+  useEffect(() => {
+    for (const viewSide of VIEW_SIDES) {
+      for (const slug of GLOVES_OVERLAY_SLUGS) {
+        const preloadUrl = getGlovesOverlayUrl(slug, viewSide);
+        if (!preloadUrl) continue;
+        const img = new Image();
+        img.src = preloadUrl;
+      }
+    }
+  }, []);
+
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
       setPendingOverlay(null);
@@ -165,6 +187,19 @@ export function FighterCompositor() {
   }, [gaitersUrl, shownGaiters]);
 
   useEffect(() => {
+    if (glovesUrl === shownGloves) {
+      setPendingGloves(null);
+      return;
+    }
+    if (glovesUrl === null) {
+      setShownGloves(null);
+      setPendingGloves(null);
+      return;
+    }
+    setPendingGloves(glovesUrl);
+  }, [glovesUrl, shownGloves]);
+
+  useEffect(() => {
     if (gogglesUrl === shownGoggles) {
       setPendingGoggles(null);
       return;
@@ -181,7 +216,7 @@ export function FighterCompositor() {
     <div
       className="fighter-stage studio-stage"
       role="img"
-      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''}${kit.gogglesSlug ? ' · очки' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
+      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''}${kit.glovesSlug ? ' · перчатки' : ''}${kit.gogglesSlug ? ' · очки' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
       style={{ background: STUDIO_STAGE_BG }}
     >
       <img className="studio-render is-base" src={shown} alt="" draggable={false} />
@@ -216,6 +251,26 @@ export function FighterCompositor() {
           onLoad={() => {
             setShownGaiters(pendingGaiters);
             setPendingGaiters(null);
+          }}
+        />
+      )}
+      {shownGloves && (
+        <img
+          className="studio-render studio-gloves-overlay"
+          src={shownGloves}
+          alt=""
+          draggable={false}
+        />
+      )}
+      {pendingGloves && pendingGloves !== shownGloves && (
+        <img
+          className="studio-render studio-gloves-overlay is-incoming"
+          src={pendingGloves}
+          alt=""
+          draggable={false}
+          onLoad={() => {
+            setShownGloves(pendingGloves);
+            setPendingGloves(null);
           }}
         />
       )}
