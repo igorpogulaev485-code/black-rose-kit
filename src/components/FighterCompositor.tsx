@@ -5,6 +5,7 @@ import {
   HEADWEAR_LABEL,
   STUDIO_STAGE_BG,
   UNIFORM_LABEL,
+  getGaitersOverlayUrl,
   headwearOverlayUrl,
   studioKitKind,
   studioRenderUrl,
@@ -33,9 +34,9 @@ const CARRIER_OPTIONS: CarrierKind[] = [
 const VIEW_SIDES: ViewSide[] = ['front', 'back'];
 
 /**
- * Studio-grade fighter stage: base PNG + optional headwear overlay.
+ * Studio-grade fighter stage: base PNG + optional headwear / gaiters overlays.
  * Smooth crossfade when side, uniform, carrier, or gear color changes.
- * Headwear swaps stay pixel-aligned with no layout shift.
+ * Overlay swaps stay pixel-aligned with no layout shift.
  */
 export function FighterCompositor() {
   const kit = useKitStore((s) => s.kit);
@@ -48,12 +49,17 @@ export function FighterCompositor() {
     side,
     gearColor,
   );
+  const gaitersUrl = kit.gaiters
+    ? getGaitersOverlayUrl(kit.uniform, gearColor, side)
+    : null;
   const kind = studioKitKind(kit.carrier);
 
   const [shown, setShown] = useState(url);
   const [next, setNext] = useState<string | null>(null);
   const [shownOverlay, setShownOverlay] = useState<string | null>(overlayUrl);
   const [pendingOverlay, setPendingOverlay] = useState<string | null>(null);
+  const [shownGaiters, setShownGaiters] = useState<string | null>(gaitersUrl);
+  const [pendingGaiters, setPendingGaiters] = useState<string | null>(null);
 
   useEffect(() => {
     if (url === shown || url === next) return;
@@ -97,6 +103,17 @@ export function FighterCompositor() {
     }
   }, [gearColor]);
 
+  // Preload gaiters overlays for both uniform families × gear color (both sides).
+  useEffect(() => {
+    for (const viewSide of VIEW_SIDES) {
+      for (const uniform of UNIFORM_OPTIONS) {
+        const preloadUrl = getGaitersOverlayUrl(uniform, gearColor, viewSide);
+        const img = new Image();
+        img.src = preloadUrl;
+      }
+    }
+  }, [gearColor]);
+
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
       setPendingOverlay(null);
@@ -110,11 +127,24 @@ export function FighterCompositor() {
     setPendingOverlay(overlayUrl);
   }, [overlayUrl, shownOverlay]);
 
+  useEffect(() => {
+    if (gaitersUrl === shownGaiters) {
+      setPendingGaiters(null);
+      return;
+    }
+    if (gaitersUrl === null) {
+      setShownGaiters(null);
+      setPendingGaiters(null);
+      return;
+    }
+    setPendingGaiters(gaitersUrl);
+  }, [gaitersUrl, shownGaiters]);
+
   return (
     <div
       className="fighter-stage studio-stage"
       role="img"
-      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]} · ${side === 'front' ? 'спереди' : 'со спины'}`}
+      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
       style={{ background: STUDIO_STAGE_BG }}
     >
       <img className="studio-render is-base" src={shown} alt="" draggable={false} />
@@ -149,6 +179,26 @@ export function FighterCompositor() {
           onLoad={() => {
             setShownOverlay(pendingOverlay);
             setPendingOverlay(null);
+          }}
+        />
+      )}
+      {shownGaiters && (
+        <img
+          className="studio-render studio-gaiters-overlay"
+          src={shownGaiters}
+          alt=""
+          draggable={false}
+        />
+      )}
+      {pendingGaiters && pendingGaiters !== shownGaiters && (
+        <img
+          className="studio-render studio-gaiters-overlay is-incoming"
+          src={pendingGaiters}
+          alt=""
+          draggable={false}
+          onLoad={() => {
+            setShownGaiters(pendingGaiters);
+            setPendingGaiters(null);
           }}
         />
       )}
