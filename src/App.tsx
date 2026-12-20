@@ -4,6 +4,7 @@ import { CityTabs } from './components/CityTabs';
 import { WhySSO } from './components/WhySSO';
 import { FighterPanel } from './components/FighterPanel';
 import { GearLayers } from './components/GearLayers';
+import { PresetPicker } from './components/PresetPicker';
 import { ShoppingList } from './components/ShoppingList';
 import { loadCatalog, loadPouchMeta } from './data/catalog';
 import { useKitStore } from './store/useKitStore';
@@ -13,6 +14,7 @@ export default function App() {
   const setTheme = useKitStore((s) => s.setTheme);
   const theme = useKitStore((s) => s.theme);
   const ready = useKitStore((s) => s.ready);
+  const fighterTab = useKitStore((s) => s.fighterTab);
 
   useEffect(() => {
     setTheme(theme);
@@ -36,9 +38,28 @@ export default function App() {
           </section>
         ) : (
           <>
-            <FighterPanel />
-            <GearLayers />
-            <ShoppingList />
+            <div className="preset-bar">
+              <PresetPicker />
+            </div>
+            <div
+              className={
+                'kit-workbench' +
+                (fighterTab === 'schematic' ? ' is-pals' : '')
+              }
+            >
+              <div className="kit-col kit-col-base">
+                <GearLayers section="base" />
+              </div>
+              <div className="kit-col kit-col-center">
+                <FighterPanel />
+              </div>
+              <div className="kit-col kit-col-details">
+                <GearLayers section="details" />
+              </div>
+              <div className="kit-col kit-col-shop">
+                <ShoppingList />
+              </div>
+            </div>
             <WhySSO />
           </>
         )}

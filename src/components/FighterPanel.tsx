@@ -1,7 +1,6 @@
 import { useMemo } from 'react';
 import { FighterCompositor } from './FighterCompositor';
 import { MolleSchematic } from './MolleSchematic';
-import { PresetPicker } from './PresetPicker';
 import { GEAR_COLOR_LABEL } from '../data/studioRenders';
 import { carrierIsSmersh } from '../data/molleZones';
 import { useKitStore } from '../store/useKitStore';
@@ -47,8 +46,6 @@ export function FighterPanel() {
 
   return (
     <section className="panel fighter-panel hero-panel">
-      <PresetPicker />
-
       <div className="seg-toggle primary-toggle" role="tablist">
         <button
           type="button"
