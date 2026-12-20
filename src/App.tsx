@@ -56,9 +56,9 @@ export default function App() {
               <div className="kit-col kit-col-details">
                 <GearLayers section="details" />
               </div>
-              <div className="kit-col kit-col-shop">
-                <ShoppingList />
-              </div>
+            </div>
+            <div className="kit-shop">
+              <ShoppingList />
             </div>
             <WhySSO />
           </>
