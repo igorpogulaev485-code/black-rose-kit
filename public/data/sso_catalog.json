@@ -1,6 +1,6 @@
 {
   "fetched": "2026-12-19",
-  "count": 77,
+  "count": 79,
   "items": [
     {
       "source": "sso-mil.ru",
@@ -3459,6 +3459,32 @@
       "http_status": 200,
       "title": "Ботинки B12036 Asolo Nuptse GV MM Brown",
       "price_rub": 33830,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_combat",
+      "tier": "Доступный",
+      "slug": "boots-bertsy-black",
+      "url": "https://www.airsoft66.ru/catalog/odezhda_militari/obuv_takticheskaya/",
+      "http_status": 200,
+      "title": "Берцы классические высокие (Чёрные)",
+      "price_rub": 4900,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_combat",
+      "tier": "Доступный",
+      "slug": "boots-bertsy-olive",
+      "url": "https://www.airsoft66.ru/catalog/odezhda_militari/obuv_takticheskaya/",
+      "http_status": 200,
+      "title": "Берцы классические высокие (Зелёные / Олива)",
+      "price_rub": 5200,
       "photos": [],
       "photo_status": "нет фото"
     },

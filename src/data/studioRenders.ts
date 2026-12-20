@@ -143,6 +143,32 @@ export function getGlovesOverlayUrl(
   return assetUrl(`renders/gloves/${stem}_${side}.png`);
 }
 
+/** Catalog slug → boots overlay filename stem (`boots_<stem>_{front|back}.png`). */
+const BOOTS_OVERLAY_BY_SLUG: Record<string, string> = {
+  'boots-combat-a66-mid': 'boots_combat_a66_mid',
+  'boots-combat-alment-aphelion': 'boots_combat_alment_aphelion',
+  'boots-combat-asolo-nuptse': 'boots_combat_asolo_nuptse',
+  'boots-trek-a66-olive': 'boots_trek_a66_olive',
+  'boots-trek-thb-torres': 'boots_trek_thb_torres',
+  'boots-trek-dolomite-tofana': 'boots_trek_dolomite_tofana',
+  'boots-bertsy-black': 'boots_bertsy_black',
+  'boots-bertsy-olive': 'boots_bertsy_olive',
+};
+
+/**
+ * RGBA boots overlay for the selected catalog slug.
+ * Front and back; returns null when no boots are selected or slug is unknown.
+ */
+export function getBootsOverlayUrl(
+  bootsSlug: string | null | undefined,
+  side: 'front' | 'back',
+): string | null {
+  if (!bootsSlug) return null;
+  const stem = BOOTS_OVERLAY_BY_SLUG[bootsSlug];
+  if (!stem) return null;
+  return assetUrl(`renders/boots/${stem}_${side}.png`);
+}
+
 export const GEAR_COLOR_LABEL: Record<GearColor, string> = {
   spektr: 'Спектр',
   olive: 'Олива',
