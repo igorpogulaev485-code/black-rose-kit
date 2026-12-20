@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   CARRIER_LABEL,
   GEAR_COLOR_LABEL,
@@ -14,53 +14,7 @@ import {
   studioRenderUrl,
 } from '../data/studioRenders';
 import { useKitStore } from '../store/useKitStore';
-import type {
-  CarrierKind,
-  HeadwearKind,
-  UniformBase,
-  ViewSide,
-} from '../types';
-
-const HEADWEAR_OPTIONS: HeadwearKind[] = ['panama', 'cap', 'helmet', 'none'];
-const UNIFORM_OPTIONS: UniformBase[] = [
-  'partizan',
-  'combat_shirt',
-  'combat_jacket',
-];
-const CARRIER_OPTIONS: CarrierKind[] = [
-  'smersh',
-  'plate_belt',
-  'plate',
-  'belt',
-  'none',
-];
-const VIEW_SIDES: ViewSide[] = ['front', 'back'];
-
-const GOGGLES_OVERLAY_SLUGS = [
-  'ochki-pmx-g-4610st',
-  'ochki-pmx-g-4680s-smoke',
-  'ochki-pmx-g-4630s-yellow',
-  'ochki-amparo-premium-dual',
-  'ochki-tactical-closed-smoke',
-  'ochki-pmx-gb27wmd-setka',
-] as const;
-
-const GLOVES_OVERLAY_SLUGS = [
-  'gloves-olive-knuckle',
-  'gloves-force-time',
-  'gloves-mechanix-fastfit',
-] as const;
-
-const BOOTS_OVERLAY_SLUGS = [
-  'boots-combat-a66-mid',
-  'boots-combat-alment-aphelion',
-  'boots-combat-asolo-nuptse',
-  'boots-trek-a66-olive',
-  'boots-trek-thb-torres',
-  'boots-trek-dolomite-tofana',
-  'boots-bertsy-black',
-  'boots-bertsy-olive',
-] as const;
+import type { ViewSide } from '../types';
 
 /**
  * Studio-grade fighter stage: base PNG + boots / gaiters / gloves / headwear / goggles.
@@ -100,92 +54,58 @@ export function FighterCompositor() {
   const [shownGoggles, setShownGoggles] = useState<string | null>(gogglesUrl);
   const [pendingGoggles, setPendingGoggles] = useState<string | null>(null);
 
+  const crossfadeTimerRef = useRef<number | null>(null);
+  const latestUrlRef = useRef(url);
+  latestUrlRef.current = url;
+
+  const clearCrossfadeTimer = () => {
+    if (crossfadeTimerRef.current != null) {
+      window.clearTimeout(crossfadeTimerRef.current);
+      crossfadeTimerRef.current = null;
+    }
+  };
+
   useEffect(() => {
-    if (url === shown || url === next) return;
+    if (url === shown) {
+      clearCrossfadeTimer();
+      setNext(null);
+      return;
+    }
+    if (url === next) return;
     setNext(url);
   }, [url, shown, next]);
 
-  // Preload all uniform × carrier × side bases for the active gear color.
-  useEffect(() => {
-    for (const viewSide of VIEW_SIDES) {
-      for (const uniform of UNIFORM_OPTIONS) {
-        for (const carrier of CARRIER_OPTIONS) {
-          const preloadUrl = studioRenderUrl(
-            carrier,
-            uniform,
-            viewSide,
-            gearColor,
-          );
-          const img = new Image();
-          img.src = preloadUrl;
-        }
-      }
-    }
-  }, [gearColor]);
+  useEffect(() => () => clearCrossfadeTimer(), []);
 
-  // Preload overlays for both head geometries + gear color (both sides).
+  // Preload only the opposite side of the current active combination.
   useEffect(() => {
-    for (const viewSide of VIEW_SIDES) {
-      for (const headwear of HEADWEAR_OPTIONS) {
-        for (const carrier of CARRIER_OPTIONS) {
-          const preloadUrl = headwearOverlayUrl(
-            carrier,
-            headwear,
-            viewSide,
-            gearColor,
-          );
-          if (!preloadUrl) continue;
-          const img = new Image();
-          img.src = preloadUrl;
-        }
-      }
-    }
-  }, [gearColor]);
-
-  // Preload gaiters overlays for both uniform families × gear color (both sides).
-  useEffect(() => {
-    for (const viewSide of VIEW_SIDES) {
-      for (const uniform of UNIFORM_OPTIONS) {
-        const preloadUrl = getGaitersOverlayUrl(uniform, gearColor, viewSide);
-        const img = new Image();
-        img.src = preloadUrl;
-      }
-    }
-  }, [gearColor]);
-
-  // Preload all 6 front goggles overlays once.
-  useEffect(() => {
-    for (const slug of GOGGLES_OVERLAY_SLUGS) {
-      const preloadUrl = getGogglesOverlayUrl(slug, 'front');
+    const opposite: ViewSide = side === 'front' ? 'back' : 'front';
+    const candidates = [
+      studioRenderUrl(kit.carrier, kit.uniform, opposite, gearColor),
+      headwearOverlayUrl(kit.carrier, kit.headwear, opposite, gearColor),
+      getBootsOverlayUrl(kit.bootsSlug, opposite),
+      kit.gaiters
+        ? getGaitersOverlayUrl(kit.uniform, gearColor, opposite)
+        : null,
+      getGlovesOverlayUrl(kit.glovesSlug, opposite),
+      getGogglesOverlayUrl(kit.gogglesSlug, opposite),
+    ];
+    for (const preloadUrl of candidates) {
       if (!preloadUrl) continue;
       const img = new Image();
       img.src = preloadUrl;
     }
-  }, []);
-
-  // Preload all 3 gloves models × both sides once.
-  useEffect(() => {
-    for (const viewSide of VIEW_SIDES) {
-      for (const slug of GLOVES_OVERLAY_SLUGS) {
-        const preloadUrl = getGlovesOverlayUrl(slug, viewSide);
-        if (!preloadUrl) continue;
-        const img = new Image();
-        img.src = preloadUrl;
-      }
-    }
-  }, []);
-
-  // Preload all 8 boots models × both sides once.
-  useEffect(() => {
-    for (const viewSide of VIEW_SIDES) {
-      for (const slug of BOOTS_OVERLAY_SLUGS) {
-        const preloadUrl = getBootsOverlayUrl(slug, viewSide);
-        if (!preloadUrl) continue;
-        const img = new Image();
-        img.src = preloadUrl;
-      }
-    }
-  }, []);
+  }, [
+    side,
+    kit.carrier,
+    kit.uniform,
+    kit.headwear,
+    kit.bootsSlug,
+    kit.gaiters,
+    kit.glovesSlug,
+    kit.gogglesSlug,
+    gearColor,
+  ]);
 
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
@@ -267,10 +187,22 @@ export function FighterCompositor() {
           alt=""
           draggable={false}
           onLoad={() => {
-            window.setTimeout(() => {
-              setShown(next);
+            const loadedUrl = next;
+            if (loadedUrl !== latestUrlRef.current) return;
+            clearCrossfadeTimer();
+            crossfadeTimerRef.current = window.setTimeout(() => {
+              if (latestUrlRef.current !== loadedUrl) {
+                setNext(null);
+                return;
+              }
+              setShown(loadedUrl);
               setNext(null);
+              crossfadeTimerRef.current = null;
             }, 180);
+          }}
+          onError={() => {
+            clearCrossfadeTimer();
+            setNext(null);
           }}
         />
       )}
@@ -292,6 +224,7 @@ export function FighterCompositor() {
             setShownBoots(pendingBoots);
             setPendingBoots(null);
           }}
+          onError={() => setPendingBoots(null)}
         />
       )}
       {shownGaiters && (
@@ -312,6 +245,7 @@ export function FighterCompositor() {
             setShownGaiters(pendingGaiters);
             setPendingGaiters(null);
           }}
+          onError={() => setPendingGaiters(null)}
         />
       )}
       {shownGloves && (
@@ -332,6 +266,7 @@ export function FighterCompositor() {
             setShownGloves(pendingGloves);
             setPendingGloves(null);
           }}
+          onError={() => setPendingGloves(null)}
         />
       )}
       {shownOverlay && (
@@ -352,6 +287,7 @@ export function FighterCompositor() {
             setShownOverlay(pendingOverlay);
             setPendingOverlay(null);
           }}
+          onError={() => setPendingOverlay(null)}
         />
       )}
       {shownGoggles && (
@@ -372,6 +308,7 @@ export function FighterCompositor() {
             setShownGoggles(pendingGoggles);
             setPendingGoggles(null);
           }}
+          onError={() => setPendingGoggles(null)}
         />
       )}
     </div>

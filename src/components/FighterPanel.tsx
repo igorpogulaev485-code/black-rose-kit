@@ -2,20 +2,29 @@ import { useMemo } from 'react';
 import { FighterCompositor } from './FighterCompositor';
 import { MolleSchematic } from './MolleSchematic';
 import { PresetPicker } from './PresetPicker';
-import { GEAR_COLOR_LABEL, studioKitKind } from '../data/studioRenders';
+import { GEAR_COLOR_LABEL } from '../data/studioRenders';
 import { carrierIsSmersh } from '../data/molleZones';
 import { useKitStore } from '../store/useKitStore';
 import type { GearColor, KitSelection } from '../types';
+
+function beltLabel(beltSlug: string | null): string {
+  return beltSlug === 'poyas-pecheneg-molle' ? 'Пояс Печенег' : 'Пояс Воин';
+}
 
 function summaryLine(kit: KitSelection): string {
   const parts: string[] = [];
   if (kit.uniform === 'partizan') parts.push('Партизан');
   if (kit.uniform === 'combat_shirt') parts.push('Комбат рубашка');
   if (kit.uniform === 'combat_jacket') parts.push('Комбат куртка');
-  if (carrierIsSmersh(kit.carrier)) parts.push('СМЕРШ АК');
-  else {
+  if (kit.carrier === 'none') {
+    parts.push('Без носителя');
+  } else if (carrierIsSmersh(kit.carrier)) {
+    parts.push('СМЕРШ АК');
+  } else {
     if (kit.carrier === 'plate' || kit.carrier === 'plate_belt') parts.push('Плейт');
-    if (kit.carrier === 'belt' || kit.carrier === 'plate_belt') parts.push('Пояс Воин');
+    if (kit.carrier === 'belt' || kit.carrier === 'plate_belt') {
+      parts.push(beltLabel(kit.beltSlug));
+    }
   }
   if (kit.headwear === 'panama') parts.push('Панама');
   if (kit.headwear === 'cap') parts.push('Кепка');
@@ -34,7 +43,7 @@ export function FighterPanel() {
   const setGearColor = useKitStore((s) => s.setGearColor);
   const gearColor = (kit.gearColor ?? 'spektr') as GearColor;
   const summary = useMemo(() => summaryLine(kit), [kit]);
-  const kitKind = studioKitKind(kit.carrier);
+  const showGearColorNote = kit.carrier !== 'none' || kit.gaiters;
 
   return (
     <section className="panel fighter-panel hero-panel">
@@ -79,15 +88,13 @@ export function FighterPanel() {
                 Олива
               </button>
             </div>
-            <p className="muted tiny gear-color-hint">
-              {gearColor === 'spektr'
-                ? 'Основной камуфляж команды ССО «Спектр»'
-                : 'Резерв устава: «Олива» при перебоях со «Спектром»'}
-              {' · '}
-              {kitKind === 'forest'
-                ? 'Голова: лес (панама в базе)'
-                : 'Голова: CQB (шлем FAST в базе)'}
-            </p>
+            {showGearColorNote && (
+              <p className="muted tiny gear-color-hint">
+                {gearColor === 'spektr'
+                  ? 'Основной камуфляж команды ССО «Спектр»'
+                  : 'Резерв устава: «Олива» при перебоях со «Спектром»'}
+              </p>
+            )}
           </div>
 
           <div className="seg-toggle side-toggle compact">

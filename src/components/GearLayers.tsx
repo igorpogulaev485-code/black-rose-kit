@@ -61,12 +61,16 @@ export function GearLayers() {
     ...bySlot(catalog, 'boots_combat'),
     ...bySlot(catalog, 'boots_trekking'),
   ];
+  const gaitersItem = catalog.find((i) => i.slug === 'gamashi');
+  const gaitersHint = gaitersItem
+    ? `Защита голени · ${formatPrice(gaitersItem.price_rub)}`
+    : 'Защита голени · 3 400 ₽';
 
   const smersh = carrierIsSmersh(kit.carrier);
 
   return (
     <section className="panel gear-panel">
-      <h2>3. Слои снаряжения</h2>
+      <h2>Слои снаряжения</h2>
 
       <OptionGrid<UniformBase>
         label="Форма"
@@ -162,7 +166,7 @@ export function GearLayers() {
             onClick={() => setGaiters(true)}
           >
             <strong>Гамаши ССО</strong>
-            <span>Фотореалистичный слой</span>
+            <span>{gaitersHint}</span>
           </button>
         </div>
       </div>
@@ -171,20 +175,21 @@ export function GearLayers() {
         <h3>Очки (приоритет + отстрел)</h3>
         <div className="option-grid catalog-grid">
           {goggles.map((p) => (
-            <button
+            <div
               key={p.slug}
-              type="button"
               className={
                 'option-card' + (kit.gogglesSlug === p.slug ? ' is-active' : '')
               }
-              onClick={() => setGoggles(p.slug)}
             >
-              <strong>{p.title}</strong>
-              <span>{formatPrice(p.price_rub)}</span>
-              <label
-                className="owned-check"
-                onClick={(e) => e.stopPropagation()}
+              <button
+                type="button"
+                className="option-card-main"
+                onClick={() => setGoggles(p.slug)}
               >
+                <strong>{p.title}</strong>
+                <span>{formatPrice(p.price_rub)}</span>
+              </button>
+              <label className="owned-check">
                 <input
                   type="checkbox"
                   checked={!!kit.owned[p.slug]}
@@ -192,7 +197,7 @@ export function GearLayers() {
                 />
                 Уже есть
               </label>
-            </button>
+            </div>
           ))}
         </div>
       </div>

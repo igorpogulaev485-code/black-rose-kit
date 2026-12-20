@@ -64,6 +64,7 @@ export function buildShoppingList(
   kit: KitSelection,
 ): ShoppingRow[] {
   const rows: ShoppingRow[] = [];
+  /** Base gear slots: keep a single row at qty 1 (dedupe by slug). */
   const push = (slug: string | null | undefined, note?: string) => {
     if (!slug) return;
     const item = bySlug(items, slug);
@@ -76,8 +77,18 @@ export function buildShoppingList(
       price: item.price_rub,
       url: item.url,
       owned: !!kit.owned[item.slug],
+      qty: 1,
       note,
     });
+  };
+  /** MOLLE placements: identical pouches stack via qty. */
+  const pushPlacement = (slug: string, note?: string) => {
+    const existing = rows.find((r) => r.slug === slug);
+    if (existing) {
+      existing.qty += 1;
+      return;
+    }
+    push(slug, note);
   };
 
   // Priority: goggles first, then uniform
@@ -116,7 +127,7 @@ export function buildShoppingList(
   // Cell-accurate placements (skip locked factory SMERSH slug duplicates)
   for (const p of kit.placements ?? []) {
     if (p.locked && p.slug === 'smersh-ak') continue;
-    push(p.slug, `${p.molleCols} яч. MOLLE`);
+    pushPlacement(p.slug, `${p.molleCols} яч. MOLLE`);
   }
 
   const hasHydrationCarrier = (kit.placements ?? []).some(
@@ -133,7 +144,7 @@ export function buildShoppingList(
 export function shoppingTotal(rows: ShoppingRow[], onlyMissing = true): number {
   return rows
     .filter((r) => (onlyMissing ? !r.owned : true))
-    .reduce((s, r) => s + r.price, 0);
+    .reduce((s, r) => s + r.price * r.qty, 0);
 }
 
 export const SLOT_LABELS: Record<string, string> = {
