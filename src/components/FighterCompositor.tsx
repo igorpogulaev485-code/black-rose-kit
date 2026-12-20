@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
+  CARRIER_LABEL,
   GEAR_COLOR_LABEL,
   HEADWEAR_LABEL,
   STUDIO_STAGE_BG,
@@ -9,7 +10,12 @@ import {
   studioRenderUrl,
 } from '../data/studioRenders';
 import { useKitStore } from '../store/useKitStore';
-import type { HeadwearKind, UniformBase, ViewSide } from '../types';
+import type {
+  CarrierKind,
+  HeadwearKind,
+  UniformBase,
+  ViewSide,
+} from '../types';
 
 const HEADWEAR_OPTIONS: HeadwearKind[] = ['panama', 'cap', 'helmet', 'none'];
 const UNIFORM_OPTIONS: UniformBase[] = [
@@ -17,11 +23,18 @@ const UNIFORM_OPTIONS: UniformBase[] = [
   'combat_shirt',
   'combat_jacket',
 ];
+const CARRIER_OPTIONS: CarrierKind[] = [
+  'smersh',
+  'plate_belt',
+  'plate',
+  'belt',
+  'none',
+];
 const VIEW_SIDES: ViewSide[] = ['front', 'back'];
 
 /**
  * Studio-grade fighter stage: base PNG + optional headwear overlay.
- * Smooth crossfade when side, uniform, Лес/CQB kit, or gear color changes.
+ * Smooth crossfade when side, uniform, carrier, or gear color changes.
  * Headwear swaps stay pixel-aligned with no layout shift.
  */
 export function FighterCompositor() {
@@ -47,38 +60,42 @@ export function FighterCompositor() {
     setNext(url);
   }, [url, shown, next]);
 
-  // Preload all uniform × side bases for the active carrier + gear color.
+  // Preload all uniform × carrier × side bases for the active gear color.
   useEffect(() => {
     for (const viewSide of VIEW_SIDES) {
       for (const uniform of UNIFORM_OPTIONS) {
-        const preloadUrl = studioRenderUrl(
-          kit.carrier,
-          uniform,
-          viewSide,
-          gearColor,
-        );
-        const img = new Image();
-        img.src = preloadUrl;
+        for (const carrier of CARRIER_OPTIONS) {
+          const preloadUrl = studioRenderUrl(
+            carrier,
+            uniform,
+            viewSide,
+            gearColor,
+          );
+          const img = new Image();
+          img.src = preloadUrl;
+        }
       }
     }
-  }, [kit.carrier, gearColor]);
+  }, [gearColor]);
 
-  // Preload overlays for the active kit + gear color (both sides).
+  // Preload overlays for both head geometries + gear color (both sides).
   useEffect(() => {
     for (const viewSide of VIEW_SIDES) {
       for (const headwear of HEADWEAR_OPTIONS) {
-        const preloadUrl = headwearOverlayUrl(
-          kit.carrier,
-          headwear,
-          viewSide,
-          gearColor,
-        );
-        if (!preloadUrl) continue;
-        const img = new Image();
-        img.src = preloadUrl;
+        for (const carrier of CARRIER_OPTIONS) {
+          const preloadUrl = headwearOverlayUrl(
+            carrier,
+            headwear,
+            viewSide,
+            gearColor,
+          );
+          if (!preloadUrl) continue;
+          const img = new Image();
+          img.src = preloadUrl;
+        }
       }
     }
-  }, [kit.carrier, gearColor]);
+  }, [gearColor]);
 
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
@@ -97,7 +114,7 @@ export function FighterCompositor() {
     <div
       className="fighter-stage studio-stage"
       role="img"
-      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${kind === 'forest' ? 'Лес СМЕРШ' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]} · ${side === 'front' ? 'спереди' : 'со спины'}`}
+      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]} · ${side === 'front' ? 'спереди' : 'со спины'}`}
       style={{ background: STUDIO_STAGE_BG }}
     >
       <img className="studio-render is-base" src={shown} alt="" draggable={false} />
