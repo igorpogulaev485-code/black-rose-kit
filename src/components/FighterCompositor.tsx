@@ -5,6 +5,7 @@ import {
   HEADWEAR_LABEL,
   STUDIO_STAGE_BG,
   UNIFORM_LABEL,
+  getBootsOverlayUrl,
   getGaitersOverlayUrl,
   getGlovesOverlayUrl,
   getGogglesOverlayUrl,
@@ -50,11 +51,22 @@ const GLOVES_OVERLAY_SLUGS = [
   'gloves-mechanix-fastfit',
 ] as const;
 
+const BOOTS_OVERLAY_SLUGS = [
+  'boots-combat-a66-mid',
+  'boots-combat-alment-aphelion',
+  'boots-combat-asolo-nuptse',
+  'boots-trek-a66-olive',
+  'boots-trek-thb-torres',
+  'boots-trek-dolomite-tofana',
+  'boots-bertsy-black',
+  'boots-bertsy-olive',
+] as const;
+
 /**
- * Studio-grade fighter stage: base PNG + gaiters / gloves / headwear / goggles.
+ * Studio-grade fighter stage: base PNG + boots / gaiters / gloves / headwear / goggles.
  * Smooth crossfade when side, uniform, carrier, or gear color changes.
  * Overlay swaps stay pixel-aligned with no layout shift.
- * Stack order: base < gaiters ≈ gloves < headwear < goggles.
+ * Stack order: base < boots < gaiters < gloves < headwear < goggles.
  */
 export function FighterCompositor() {
   const kit = useKitStore((s) => s.kit);
@@ -67,6 +79,7 @@ export function FighterCompositor() {
     side,
     gearColor,
   );
+  const bootsUrl = getBootsOverlayUrl(kit.bootsSlug, side);
   const gaitersUrl = kit.gaiters
     ? getGaitersOverlayUrl(kit.uniform, gearColor, side)
     : null;
@@ -78,6 +91,8 @@ export function FighterCompositor() {
   const [next, setNext] = useState<string | null>(null);
   const [shownOverlay, setShownOverlay] = useState<string | null>(overlayUrl);
   const [pendingOverlay, setPendingOverlay] = useState<string | null>(null);
+  const [shownBoots, setShownBoots] = useState<string | null>(bootsUrl);
+  const [pendingBoots, setPendingBoots] = useState<string | null>(null);
   const [shownGaiters, setShownGaiters] = useState<string | null>(gaitersUrl);
   const [pendingGaiters, setPendingGaiters] = useState<string | null>(null);
   const [shownGloves, setShownGloves] = useState<string | null>(glovesUrl);
@@ -160,6 +175,18 @@ export function FighterCompositor() {
     }
   }, []);
 
+  // Preload all 8 boots models × both sides once.
+  useEffect(() => {
+    for (const viewSide of VIEW_SIDES) {
+      for (const slug of BOOTS_OVERLAY_SLUGS) {
+        const preloadUrl = getBootsOverlayUrl(slug, viewSide);
+        if (!preloadUrl) continue;
+        const img = new Image();
+        img.src = preloadUrl;
+      }
+    }
+  }, []);
+
   useEffect(() => {
     if (overlayUrl === shownOverlay) {
       setPendingOverlay(null);
@@ -172,6 +199,19 @@ export function FighterCompositor() {
     }
     setPendingOverlay(overlayUrl);
   }, [overlayUrl, shownOverlay]);
+
+  useEffect(() => {
+    if (bootsUrl === shownBoots) {
+      setPendingBoots(null);
+      return;
+    }
+    if (bootsUrl === null) {
+      setShownBoots(null);
+      setPendingBoots(null);
+      return;
+    }
+    setPendingBoots(bootsUrl);
+  }, [bootsUrl, shownBoots]);
 
   useEffect(() => {
     if (gaitersUrl === shownGaiters) {
@@ -216,7 +256,7 @@ export function FighterCompositor() {
     <div
       className="fighter-stage studio-stage"
       role="img"
-      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.gaiters ? ' · гамаши' : ''}${kit.glovesSlug ? ' · перчатки' : ''}${kit.gogglesSlug ? ' · очки' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
+      aria-label={`Боец · ${UNIFORM_LABEL[kit.uniform]} · ${CARRIER_LABEL[kit.carrier]} · ${kind === 'forest' ? 'лес' : 'CQB'} · ${HEADWEAR_LABEL[kit.headwear]} · ${GEAR_COLOR_LABEL[gearColor]}${kit.bootsSlug ? ' · ботинки' : ''}${kit.gaiters ? ' · гамаши' : ''}${kit.glovesSlug ? ' · перчатки' : ''}${kit.gogglesSlug ? ' · очки' : ''} · ${side === 'front' ? 'спереди' : 'со спины'}`}
       style={{ background: STUDIO_STAGE_BG }}
     >
       <img className="studio-render is-base" src={shown} alt="" draggable={false} />
@@ -231,6 +271,26 @@ export function FighterCompositor() {
               setShown(next);
               setNext(null);
             }, 180);
+          }}
+        />
+      )}
+      {shownBoots && (
+        <img
+          className="studio-render studio-boots-overlay"
+          src={shownBoots}
+          alt=""
+          draggable={false}
+        />
+      )}
+      {pendingBoots && pendingBoots !== shownBoots && (
+        <img
+          className="studio-render studio-boots-overlay is-incoming"
+          src={pendingBoots}
+          alt=""
+          draggable={false}
+          onLoad={() => {
+            setShownBoots(pendingBoots);
+            setPendingBoots(null);
           }}
         />
       )}
