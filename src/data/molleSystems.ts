@@ -177,7 +177,7 @@ export const SYSTEM_META: Record<
   MolleSystemId,
   { title: string; short: string }
 > = {
-  plate: { title: 'Плитник ССО (Панцирь / Легат)', short: 'Плитник' },
+  plate: { title: 'Плитник ССО', short: 'Плитник' },
   belt: { title: 'Пояс «Воин» ССО', short: 'Пояс Воин' },
   smersh: { title: 'РПС СМЕРШ АК ССО', short: 'СМЕРШ АК' },
 };

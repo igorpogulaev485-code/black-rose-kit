@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { OLIVE_FALLBACK_NOTE } from '../data/branches';
 
 export function WhySSO() {
   const [open, setOpen] = useState(false);
@@ -24,6 +25,7 @@ export function WhySSO() {
             больше. Остальное снаряжение — под правила отделения и приоритеты
             безопасности.
           </p>
+          <p className="olive-note">{OLIVE_FALLBACK_NOTE}</p>
           <ol className="priority-list">
             <li>
               <strong>Сначала</strong> — защитные очки с обязательным отстрелом

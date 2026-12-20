@@ -1,4 +1,5 @@
 import { bySlot, formatPrice } from '../data/catalog';
+import { shortTitle } from '../data/shortTitles';
 import { carrierIsSmersh } from '../data/molleZones';
 import { useKitStore } from '../store/useKitStore';
 import type { CarrierKind, HeadwearKind, UniformBase } from '../types';
@@ -74,16 +75,16 @@ function BaseGearLayers() {
         onChange={setCarrier}
         options={[
           { id: 'smersh', title: 'СМЕРШ АК', hint: 'Фикс. подсумки' },
-          { id: 'plate_belt', title: 'Плейт + пояс', hint: 'PALS ячейки' },
-          { id: 'plate', title: 'Только плейт', hint: 'Плитник PALS' },
-          { id: 'belt', title: 'Только пояс', hint: '18 яч. Воин' },
+          { id: 'plate_belt', title: 'Плитник + пояс', hint: 'Ячейки MOLLE' },
+          { id: 'plate', title: 'Только плитник', hint: 'Плитник MOLLE' },
+          { id: 'belt', title: 'Только пояс', hint: 'Пояс MOLLE' },
           { id: 'none', title: 'Без носителя' },
         ]}
       />
 
       {!smersh && kit.carrier !== 'none' && kit.carrier !== 'belt' && (
         <div className="gear-group">
-          <h3>Плейт-носитель ССО</h3>
+          <h3>Плитник ССО</h3>
           <div className="option-grid catalog-grid">
             {plates.map((p) => (
               <button
@@ -94,7 +95,7 @@ function BaseGearLayers() {
                 }
                 onClick={() => setPlateSlug(p.slug)}
               >
-                <strong>{p.title}</strong>
+                <strong>{shortTitle(p.slug, p.title)}</strong>
                 <span>{formatPrice(p.price_rub)}</span>
               </button>
             ))}
@@ -115,7 +116,7 @@ function BaseGearLayers() {
                 }
                 onClick={() => setBeltSlug(p.slug)}
               >
-                <strong>{p.title}</strong>
+                <strong>{shortTitle(p.slug, p.title)}</strong>
                 <span>{formatPrice(p.price_rub)}</span>
               </button>
             ))}
@@ -130,8 +131,8 @@ function BaseGearLayers() {
         options={[
           { id: 'panama', title: 'Панама' },
           { id: 'cap', title: 'Кепка' },
-          { id: 'helmet', title: 'Ops Core FAST' },
-          { id: 'none', title: 'Без' },
+          { id: 'helmet', title: 'Шлем', hint: 'Ops Core FAST' },
+          { id: 'none', title: 'Без убора' },
         ]}
       />
     </>
@@ -145,7 +146,6 @@ function DetailGearLayers() {
   const setGoggles = useKitStore((s) => s.setGoggles);
   const setGloves = useKitStore((s) => s.setGloves);
   const setBoots = useKitStore((s) => s.setBoots);
-  const toggleOwned = useKitStore((s) => s.toggleOwned);
 
   // 3 open + 3 closed (closed clear/smoke + mesh as closed-style)
   const goggles = [
@@ -187,32 +187,23 @@ function DetailGearLayers() {
       </div>
 
       <div className="gear-group">
-        <h3>Очки (приоритет + отстрел)</h3>
+        <h3>Защитные очки</h3>
+        <p className="gear-subcaption muted">
+          Покупать первыми · обязательный отстрел
+        </p>
         <div className="option-grid catalog-grid">
           {goggles.map((p) => (
-            <div
+            <button
               key={p.slug}
+              type="button"
               className={
                 'option-card' + (kit.gogglesSlug === p.slug ? ' is-active' : '')
               }
+              onClick={() => setGoggles(p.slug)}
             >
-              <button
-                type="button"
-                className="option-card-main"
-                onClick={() => setGoggles(p.slug)}
-              >
-                <strong>{p.title}</strong>
-                <span>{formatPrice(p.price_rub)}</span>
-              </button>
-              <label className="owned-check">
-                <input
-                  type="checkbox"
-                  checked={!!kit.owned[p.slug]}
-                  onChange={() => toggleOwned(p.slug)}
-                />
-                Уже есть
-              </label>
-            </div>
+              <strong>{shortTitle(p.slug, p.title)}</strong>
+              <span>{formatPrice(p.price_rub)}</span>
+            </button>
           ))}
         </div>
       </div>
@@ -229,7 +220,7 @@ function DetailGearLayers() {
               }
               onClick={() => setGloves(p.slug)}
             >
-              <strong>{p.title}</strong>
+              <strong>{shortTitle(p.slug, p.title)}</strong>
               <span>{formatPrice(p.price_rub)}</span>
             </button>
           ))}
@@ -248,7 +239,7 @@ function DetailGearLayers() {
               }
               onClick={() => setBoots(p.slug)}
             >
-              <strong>{p.title}</strong>
+              <strong>{shortTitle(p.slug, p.title)}</strong>
               <span>{formatPrice(p.price_rub)}</span>
             </button>
           ))}

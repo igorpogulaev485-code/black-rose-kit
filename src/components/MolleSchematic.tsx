@@ -17,10 +17,11 @@ import {
   getFootprint,
   gridLabel,
 } from '../data/pouchSizing';
+import { beltDisplayName } from '../data/shortTitles';
 import { useKitStore } from '../store/useKitStore';
 import type { CatalogItem, CellPlacement, ViewSide } from '../types';
 
-/** Unified physical PALS cell size — never squish. */
+/** Unified physical MOLLE cell size — never squish. */
 export const PALS_CELL_W = 36;
 export const PALS_CELL_H = 30;
 
@@ -220,7 +221,6 @@ function PlateLayout({
   if (!front) {
     return (
       <div className="plate-layout">
-        <div className="blueprint-title">Плитник ССО · Со спины</div>
         <div className="plate-back-wrap">
           <PalsPanelGrid
             panel={byId('plate_back')}
@@ -237,7 +237,6 @@ function PlateLayout({
 
   return (
     <div className="plate-layout">
-      <div className="blueprint-title">Плитник ССО · Спереди (Панцирь / Легат)</div>
       <div className="plate-front-board">
         <div className="plate-straps" aria-hidden>
           <span />
@@ -301,7 +300,6 @@ function BeltLayout({
 }) {
   return (
     <div className="belt-layout">
-      <div className="blueprint-title">Пояс «Воин» ССО · развёртка</div>
       <div className="belt-board">
         <div className="belt-buckle-end" aria-hidden>
           <span>пряжка</span>
@@ -345,7 +343,6 @@ function SmershLayout({
   const byId = (id: string) => panels.find((p) => p.id === id)!;
   return (
     <div className="smersh-layout">
-      <div className="blueprint-title">РПС СМЕРШ АК ССО</div>
       <div className="smersh-board">
         <div className="smersh-straps">
           <PalsPanelGrid
@@ -491,7 +488,7 @@ function PouchDrawer({
               {freeHere > 1 ? `–${startCol + freeHere}` : ''}
             </h4>
             <p className="muted tiny">
-              Свободно {freeHere} яч. подряд · выберите подсумок, который
+              Свободно {freeHere} яч. подряд · выбери подсумок, который
               поместится
             </p>
           </div>
@@ -624,13 +621,23 @@ export function MolleSchematic() {
 
   const closeDrawer = () => selectCell('', -1);
 
+  const beltMeta = beltDisplayName(kit.beltSlug);
+  const systemTitle =
+    activeSystem === 'belt'
+      ? beltMeta.title
+      : activeSystem
+        ? SYSTEM_META[activeSystem].title
+        : '';
+  const systemShort = (id: MolleSystemId) =>
+    id === 'belt' ? beltMeta.short : SYSTEM_META[id].short;
+
   if (systems.length === 0) {
     return (
       <div className="schematic notice-card">
         <span className="notice-badge">Нет носителя</span>
-        <h3>Выберите плитник, пояс или СМЕРШ</h3>
+        <h3>Выбери плитник, пояс или СМЕРШ</h3>
         <p className="muted">
-          Схема PALS появляется для конкретной системы из комплекта.
+          Схема MOLLE появляется для конкретной системы из комплекта.
         </p>
       </div>
     );
@@ -640,10 +647,8 @@ export function MolleSchematic() {
     <div className="schematic pals-config">
       <div className="schematic-head">
         <div>
-          <h3>Конфигуратор MOLLE / PALS</h3>
-          <p className="muted tiny">
-            Единый размер ячейки {PALS_CELL_W}×{PALS_CELL_H}px · без сжатия
-          </p>
+          <h3>Схема MOLLE</h3>
+          <p className="muted tiny">Реальный масштаб ячеек MOLLE</p>
         </div>
         <div className="schematic-actions">
           <button type="button" className="chip" onClick={() => clearMolle()}>
@@ -678,21 +683,21 @@ export function MolleSchematic() {
               closeDrawer();
             }}
           >
-            {SYSTEM_META[id].short}
+            {systemShort(id)}
           </button>
         ))}
       </div>
 
       {activeSystem && (
         <div className="system-title">
-          {SYSTEM_META[activeSystem].title}
+          {systemTitle}
           {activeSystem === 'smersh' && (
             <button
               type="button"
               className="btn ghost tiny-btn"
               onClick={() => switchToMolleSystem()}
             >
-              Перейти на MOLLE-систему
+              Сменить на плитник + пояс
             </button>
           )}
         </div>

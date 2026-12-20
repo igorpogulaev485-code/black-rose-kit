@@ -13,7 +13,7 @@ export function AppHeader() {
         </span>
         <div className="brand-text">
           <p className="brand-name">ФСК «Black Rose»</p>
-          <h1 className="brand-title">Конфигуратор комплекта</h1>
+          <h1 className="brand-title">Конфигуратор снаряжения</h1>
         </div>
       </div>
       <div className="header-actions">
@@ -26,7 +26,7 @@ export function AppHeader() {
           {theme === 'dark' ? 'Светлая' : 'Тёмная'}
         </button>
         <a
-          className="btn btn-link cta-commander"
+          className="btn btn-cta cta-commander"
           href={VK_COMMANDER}
           target="_blank"
           rel="noreferrer"

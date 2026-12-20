@@ -6,7 +6,7 @@ const PILL_LABELS: Partial<Record<PresetId, string>> = {
   forest_classic: 'Лес · СМЕРШ',
   cqb_full: 'CQB · Полный',
   cqb_light: 'CQB · Лёгкий',
-  from_scratch: 'Свой кит',
+  from_scratch: 'Собрать с нуля',
 };
 
 export function PresetPicker() {

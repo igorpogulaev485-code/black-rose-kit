@@ -1,4 +1,4 @@
-import { BRANCHES, OLIVE_FALLBACK_NOTE } from '../data/branches';
+import { BRANCHES } from '../data/branches';
 import { useKitStore } from '../store/useKitStore';
 
 export function CityTabs() {
@@ -27,7 +27,6 @@ export function CityTabs() {
         <span className="dot">·</span>
         <span>{branch.camoSummary}</span>
       </p>
-      <p className="city-olive muted">{OLIVE_FALLBACK_NOTE}</p>
     </section>
   );
 }
