@@ -104,7 +104,8 @@ p {
 .app-shell {
   position: relative;
   min-height: 100vh;
-  overflow-x: hidden;
+  /* clip (not hidden): avoid creating a scroll container that breaks position:sticky */
+  overflow-x: clip;
 }
 
 .atmosphere {
@@ -1882,7 +1883,7 @@ p {
 /* —— Compact mobile first screen (iPhone 390×844) —— */
 @media (max-width: 640px) {
   .app-shell {
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   .app-header {
