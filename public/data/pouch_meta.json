@@ -1,0 +1,142 @@
+{
+  "sumka-akm-3-molle": {
+    "col": 0,
+    "row": 0,
+    "aspect": 1.15
+  },
+  "sumka-akm-2-raid": {
+    "col": 1,
+    "row": 0,
+    "aspect": 0.34
+  },
+  "sumka-akm-2-molle": {
+    "col": 2,
+    "row": 0,
+    "aspect": 0.77
+  },
+  "sumka-akm-1-raid": {
+    "col": 3,
+    "row": 0,
+    "aspect": 0.34
+  },
+  "sumka-akm-1-molle": {
+    "col": 0,
+    "row": 1,
+    "aspect": 0.47
+  },
+  "sumka-ak-2-grad-m": {
+    "col": 1,
+    "row": 1,
+    "aspect": 0.66
+  },
+  "sumka-ak-1-grad-m": {
+    "col": 2,
+    "row": 1,
+    "aspect": 0.7
+  },
+  "sumka-ak-2-molle-besshum": {
+    "col": 3,
+    "row": 1,
+    "aspect": 0.58
+  },
+  "sumka-akm-2-modulnyy": {
+    "col": 0,
+    "row": 2,
+    "aspect": 0.5
+  },
+  "sumka-1ak103-molle": {
+    "col": 1,
+    "row": 2,
+    "aspect": 0.44
+  },
+  "sumka-4ak-2rg-2rsp": {
+    "col": 2,
+    "row": 2,
+    "aspect": 1.25
+  },
+  "sumka-pkm-1-molle": {
+    "col": 3,
+    "row": 2,
+    "aspect": 0.66
+  },
+  "admin-podsumok-vektor": {
+    "col": 0,
+    "row": 3,
+    "aspect": 1.53
+  },
+  "sumka-sbm-ak": {
+    "col": 1,
+    "row": 3,
+    "aspect": 0.58
+  },
+  "aptechka-mr-pro-molle": {
+    "col": 2,
+    "row": 3,
+    "aspect": 0.68
+  },
+  "aptechka-mr-molle": {
+    "col": 3,
+    "row": 3,
+    "aspect": 0.6
+  },
+  "aptechka-bolshaya-molle": {
+    "col": 0,
+    "row": 4,
+    "aspect": 0.7
+  },
+  "sumka-spp-molle": {
+    "col": 1,
+    "row": 4,
+    "aspect": 0.8
+  },
+  "sumka-prg-2-molle": {
+    "col": 2,
+    "row": 4,
+    "aspect": 1.18
+  },
+  "sumka-utiliti-molle": {
+    "col": 3,
+    "row": 4,
+    "aspect": 1.34
+  },
+  "sumka-utiliti-2-molle": {
+    "col": 0,
+    "row": 5,
+    "aspect": 0.61
+  },
+  "sumka-grom-pro": {
+    "col": 1,
+    "row": 5,
+    "aspect": 1.23
+  },
+  "kobura-kp-pm-molle": {
+    "col": 2,
+    "row": 5,
+    "aspect": 0.75
+  },
+  "kobura-kp-1-pya-molle": {
+    "col": 3,
+    "row": 5,
+    "aspect": 0.66
+  },
+  "kobura-kp-vektor-molle": {
+    "col": 0,
+    "row": 6,
+    "aspect": 0.63
+  },
+  "chekhol-dlya-pitevoy-sistemy-molle": {
+    "col": 1,
+    "row": 6,
+    "aspect": 0.4
+  },
+  "ryukzak-minimap-molle": {
+    "col": 2,
+    "row": 6,
+    "aspect": 0.67
+  },
+  "ryukzak-map-molle": {
+    "col": 3,
+    "row": 6,
+    "aspect": 0.65
+  }
+}

@@ -1,0 +1,3606 @@
+{
+  "fetched": "2026-12-19",
+  "count": 75,
+  "items": [
+    {
+      "source": "sso-mil.ru",
+      "slot": "uniform_suit",
+      "slug": "kostyum-partizan",
+      "url": "https://sso-mil.ru/catalog/odezhda/kostyum_partizan/?COLOR_REF=57&SIZE_REF=12&ROST=2",
+      "http_status": 200,
+      "title": "Костюм ПАРТИЗАН",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Панацея",
+        "price_rub_min": 12000,
+        "price_rub_max": 12000
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Панацея с армированной нитью",
+          "price_rub_min": 12000,
+          "price_rub_max": 12000
+        },
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Панацея с армированной нитью",
+          "price_rub_min": 12000,
+          "price_rub_max": 12000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Панацея",
+          "price_rub_min": 12000,
+          "price_rub_max": 12000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Панацея",
+          "price_rub_min": 12000,
+          "price_rub_max": 12000
+        },
+        {
+          "code": "leto",
+          "name": "Лето",
+          "material": "Панацея",
+          "price_rub_min": 12000,
+          "price_rub_max": 12000
+        }
+      ],
+      "price_rub": 12000,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/3d4/12z0szrffwokt9n3yu8hrfhhwzgpjiwv/800_800_0/Kostyum_PARTIZAN_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/020/lyap84ls09d75jk3r3ahl1gjh027dqm9/800_800_0/Kostyum_PARTIZAN_Spektr._Kachanov_Anton._S_vatermarkoy_2.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/3d4/12z0szrffwokt9n3yu8hrfhhwzgpjiwv/800_800_0/Kostyum_PARTIZAN_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kostyum-partizan_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/020/lyap84ls09d75jk3r3ahl1gjh027dqm9/800_800_0/Kostyum_PARTIZAN_Spektr._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kostyum-partizan_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "rig_set",
+      "slug": "smersh-ak",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/komplekt_snaryazheniya_smersh_ak/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Комплект снаряжения СМЕРШ АК",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+        "price_rub_min": 14900,
+        "price_rub_max": 14900
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 14900,
+          "price_rub_max": 14900
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 15900,
+          "price_rub_max": 15900
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 15900,
+          "price_rub_max": 15900
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 14900,
+          "price_rub_max": 14900
+        }
+      ],
+      "price_rub": 14900,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/bba/boihfd7l8yilpp2pxbcoqh2qqsvr00ja/800_800_0/Komplekt_SMERSH_AK_Oliva._Kachanov_Anton._S_vatermarkoy_1.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/274/tp68px5mc78wfjf5tt6hje3cwavtlgjf/800_800_0/Komplekt_SMERSH_AK_Oliva._Kachanov_Anton._S_vatermarkoy_2.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/bba/boihfd7l8yilpp2pxbcoqh2qqsvr00ja/800_800_0/Komplekt_SMERSH_AK_Oliva._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/smersh-ak_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/274/tp68px5mc78wfjf5tt6hje3cwavtlgjf/800_800_0/Komplekt_SMERSH_AK_Oliva._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/smersh-ak_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "uniform_bottom",
+      "slug": "bryuki-kombat-pro-x",
+      "url": "https://sso-mil.ru/catalog/odezhda/bryuki_kombat_pro_x/?COLOR_REF=7&SIZE_REF=8&ROST=3",
+      "http_status": 200,
+      "title": "Брюки КОМБАТ PRO X",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "multicam",
+        "name": "Мультикам",
+        "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+        "price_rub_min": 12900,
+        "price_rub_max": 12900
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 12900,
+          "price_rub_max": 12900
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 12900,
+          "price_rub_max": 12900
+        }
+      ],
+      "price_rub": 12900,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8a4/e9zlhr9pdclp3md1vxwks7ae5xf2de7w/800_800_0/WhatsApp_Image_2025_10_28_at_11.29.31_8_.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/58f/nsm1ekj0bkfrtjw8tnq3o1klsipivx0e/800_800_0/WhatsApp_Image_2025_10_28_at_11.29.31_7_.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8a4/e9zlhr9pdclp3md1vxwks7ae5xf2de7w/800_800_0/WhatsApp_Image_2025_10_28_at_11.29.31_8_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/bryuki-kombat-pro-x_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/58f/nsm1ekj0bkfrtjw8tnq3o1klsipivx0e/800_800_0/WhatsApp_Image_2025_10_28_at_11.29.31_7_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/bryuki-kombat-pro-x_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "uniform_top",
+      "slug": "kurtka-kombat-pro",
+      "url": "https://sso-mil.ru/catalog/odezhda/kurtka_kombat_pro/?COLOR_REF=7&SIZE_REF=8&ROST=3",
+      "http_status": 200,
+      "title": "Куртка Комбат PRO",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "multicam",
+        "name": "Мультикам",
+        "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+        "price_rub_min": 11800,
+        "price_rub_max": 11800
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 11800,
+          "price_rub_max": 11800
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Rip-Stop + Spandura + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 11800,
+          "price_rub_max": 11800
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Rip-Stop + Spandura + Кордон 500D",
+          "price_rub_min": 11800,
+          "price_rub_max": 11800
+        }
+      ],
+      "price_rub": 11800,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/af3/jwlfhq396h0w7w1dv4q5u6qkx8e7tfkr/800_800_0/1.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6bd/vmmdvobq2xqrw92x00iaxjq3l6zgmjx4/800_800_0/7.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/af3/jwlfhq396h0w7w1dv4q5u6qkx8e7tfkr/800_800_0/1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kurtka-kombat-pro_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/6bd/vmmdvobq2xqrw92x00iaxjq3l6zgmjx4/800_800_0/7.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kurtka-kombat-pro_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "uniform_top",
+      "slug": "rubashka-kombat-tip-3",
+      "url": "https://sso-mil.ru/catalog/odezhda/rubashka_kombat_tip_3/?COLOR_REF=4&SIZE_REF=29&ROST=2",
+      "http_status": 200,
+      "title": "Рубашка КОМБАТ тип 3",
+      "color_ref": "4",
+      "color_selected": {
+        "code": "EMP",
+        "name": "ЕМР",
+        "material": "Rip-Stop + Coolmax + Кордон 500D",
+        "price_rub_min": 5900,
+        "price_rub_max": 5900
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Rip-Stop + Coolmax + Кордон 500D",
+          "price_rub_min": 5900,
+          "price_rub_max": 5900
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Панацея с армированной нитью + Coolmax + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 5900,
+          "price_rub_max": 5900
+        },
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Панацея с армированной нитью + Coolmax + Cordura Invista 6.6 IRR 500D",
+          "price_rub_min": 5900,
+          "price_rub_max": 5900
+        }
+      ],
+      "price_rub": 5900,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/e28/uu69jln7hkspq5l0vx0wu8729f5kgzzm/800_800_0/Rubashka_KOMBAT_tip_3_EMR_rip_stop_._Kachanov_Anton._S_vatermarkoy_1.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/c58/dgzh05igng4ou7qlenr6cgggik3au9k7/800_800_0/Rubashka_KOMBAT_tip_3_EMR_rip_stop_._Kachanov_Anton._S_vatermarkoy_2.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/e28/uu69jln7hkspq5l0vx0wu8729f5kgzzm/800_800_0/Rubashka_KOMBAT_tip_3_EMR_rip_stop_._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/rubashka-kombat-tip-3_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/c58/dgzh05igng4ou7qlenr6cgggik3au9k7/800_800_0/Rubashka_KOMBAT_tip_3_EMR_rip_stop_._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/rubashka-kombat-tip-3_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "headwear",
+      "slug": "panama-partizan",
+      "url": "https://sso-mil.ru/catalog/odezhda/panama_partizan/?COLOR_REF=28&SIZE_REF=19",
+      "http_status": 200,
+      "title": "Панама ПАРТИЗАН",
+      "color_ref": "28",
+      "color_selected": {
+        "code": "Moh_Panacea",
+        "name": "A-Tacs FG (Панацея)",
+        "material": "Панацея с армированной нитью",
+        "price_rub_min": 1100,
+        "price_rub_max": 1100
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Moh_Panacea",
+          "name": "A-Tacs FG (Панацея)",
+          "material": "Панацея с армированной нитью",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "Multicam_Panacea",
+          "name": "MultiCam (Панацея)",
+          "material": "Панацея с армированной нитью",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "SpektreRS",
+          "name": "Спектр (Rip-Stop)",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "Spektr_SKVO_Panacea",
+          "name": "Спектр СКВО (Панацея)",
+          "material": "Панацея",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "SpektrSKVO_RS",
+          "name": "Спектр СКВО (Rip-Stop)",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "dubok",
+          "name": "Жёлтый дубок",
+          "material": "Панацея",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "leto",
+          "name": "Лето",
+          "material": "Панацея",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        }
+      ],
+      "price_rub": 1100,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/780/gr194ql0co1rkadcmm7qcuwcknjd885s/800_800_0/Image_9_1_.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4bd/xrb7zdowmt47kkj9i0oabi4q6lqza0ay/800_800_0/Image_8_1_.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/780/gr194ql0co1rkadcmm7qcuwcknjd885s/800_800_0/Image_9_1_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/panama-partizan_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4bd/xrb7zdowmt47kkj9i0oabi4q6lqza0ay/800_800_0/Image_8_1_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/panama-partizan_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "belt",
+      "slug": "poyas-voin-molle-pro",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/poyas_osnova_voin_molle_pro/?COLOR_REF=132&SIZE_REF=85",
+      "http_status": 200,
+      "title": "Пояс-основа ВОИН MOLLE PRO",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+        "price_rub_min": 4800,
+        "price_rub_max": 8900
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 4800,
+          "price_rub_max": 8900
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 4800,
+          "price_rub_max": 8900
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 4600,
+          "price_rub_max": 8700
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 4600,
+          "price_rub_max": 8700
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 4600,
+          "price_rub_max": 8700
+        }
+      ],
+      "price_rub": 4800,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1e2/fmpzykgkpuypz3mbl1fpv7tcr8ikxq0c/800_800_0/5364200693289392506.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/200/3qnukiukebszbrig5rpizpjk3i5a967e/800_800_0/5364200693289392503.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/1e2/fmpzykgkpuypz3mbl1fpv7tcr8ikxq0c/800_800_0/5364200693289392506.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/poyas-voin-molle-pro_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/200/3qnukiukebszbrig5rpizpjk3i5a967e/800_800_0/5364200693289392503.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/poyas-voin-molle-pro_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_closed",
+      "slug": "sumka-ak-2-grad-m",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_ak_2_grad_m/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка АК 2 ГРАД-М",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+        "price_rub_min": 2000,
+        "price_rub_max": 2000
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2000,
+          "price_rub_max": 2000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2000,
+          "price_rub_max": 2000
+        }
+      ],
+      "price_rub": 2000,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/d16/q8fc8txlpeum1ag3z2c30pl7u1vrj3vf/800_800_0/WhatsApp_Image_2025_12_12_at_18.49.21_1_.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/d16/q8fc8txlpeum1ag3z2c30pl7u1vrj3vf/800_800_0/WhatsApp_Image_2025_12_12_at_18.49.21_1_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-ak-2-grad-m_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "harness",
+      "slug": "lyamki-lp-meduza",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/lyamki_plechevye_lp_meduza/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Лямки плечевые ЛП МЕДУЗА",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 2500,
+        "price_rub_max": 2500
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2700,
+          "price_rub_max": 2700
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2700,
+          "price_rub_max": 2700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2500,
+          "price_rub_max": 2500
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2500,
+          "price_rub_max": 2500
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2500,
+          "price_rub_max": 2500
+        }
+      ],
+      "price_rub": 2500,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/496/rv6qcda941cshewyvfcljwtywpx8r14g/800_800_0/WhatsApp_Image_2025_10_29_at_14.48.10.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/496/rv6qcda941cshewyvfcljwtywpx8r14g/800_800_0/WhatsApp_Image_2025_10_29_at_14.48.10.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/lyamki-lp-meduza_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_closed",
+      "slug": "sumka-ak-1-grad-m",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_ak_1_grad_m/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка АК 1 ГРАД-М",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+        "price_rub_min": 1600,
+        "price_rub_max": 1600
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 1700,
+          "price_rub_max": 1700
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1600,
+          "price_rub_max": 1600
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1700,
+          "price_rub_max": 1700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 1700,
+          "price_rub_max": 1700
+        }
+      ],
+      "price_rub": 1600,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ed6/qxo41d547jfu2s7a6xmz2f5eg1rs1z8x/800_800_0/WhatsApp_Image_2025_12_12_at_18.49.20_2_.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/ed6/qxo41d547jfu2s7a6xmz2f5eg1rs1z8x/800_800_0/WhatsApp_Image_2025_12_12_at_18.49.20_2_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-ak-1-grad-m_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_med",
+      "slug": "aptechka-mr-pro-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/aptechka_otryvnaya_mr_pro_molle/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Аптечка отрывная MR PRO MOLLE",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+        "price_rub_min": 2800,
+        "price_rub_max": 2800
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2800,
+          "price_rub_max": 2800
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2800,
+          "price_rub_max": 2800
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2800,
+          "price_rub_max": 2800
+        }
+      ],
+      "price_rub": 2800,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/abc/1hvt2bbq6qy82l9af5j5u1dyvt3q9v3x/800_800_0/5362006832584541668.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/929/1633i4nf1jyz2q8ssfwoxvs3ytfns58b/800_800_0/5362006832584541667.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/abc/1hvt2bbq6qy82l9af5j5u1dyvt3q9v3x/800_800_0/5362006832584541668.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-mr-pro-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/929/1633i4nf1jyz2q8ssfwoxvs3ytfns58b/800_800_0/5362006832584541667.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-mr-pro-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "belt",
+      "slug": "poyas-pecheneg-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/poyas_osnova_pecheneg_molle/?COLOR_REF=57&SIZE_REF=142",
+      "http_status": 200,
+      "title": "Пояс-основа ПЕЧЕНЕГ MOLLE",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 5200,
+        "price_rub_max": 7300
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 5400,
+          "price_rub_max": 7500
+        },
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 7500,
+          "price_rub_max": 7500
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 5400,
+          "price_rub_max": 7500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 5200,
+          "price_rub_max": 7300
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 5200,
+          "price_rub_max": 7300
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 5200,
+          "price_rub_max": 7300
+        }
+      ],
+      "price_rub": 5200,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/f63/dqy1jl0v40j2zfgyhruzclbiwcl6mzvz/800_800_0/WhatsApp_Image_2025_08_22_at_14.46.01_3_.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/39e/1gmmkdj8mpdjaidjgtvc7wadn5h5g4l2/800_800_0/WhatsApp_Image_2025_08_22_at_18.01.40.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/f63/dqy1jl0v40j2zfgyhruzclbiwcl6mzvz/800_800_0/WhatsApp_Image_2025_08_22_at_14.46.01_3_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/poyas-pecheneg-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/39e/1gmmkdj8mpdjaidjgtvc7wadn5h5g4l2/800_800_0/WhatsApp_Image_2025_08_22_at_18.01.40.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/poyas-pecheneg-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_closed",
+      "slug": "sumka-ak-2-molle-besshum",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_ak_2_molle_s_besshumnoy_zastyezhkoy_i_utyazhkoy/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка АК 2 MOLLE с бесшумной застёжкой и утяжкой",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+        "price_rub_min": 2300,
+        "price_rub_max": 2300
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        }
+      ],
+      "price_rub": 2300,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5cb/32su28rffewu2z1boqi1ta2l9enhudt9/800_800_0/Image_28_1_.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/bd9/yfemc04w49brljfili1nqdojn2ov23mv/800_800_0/Image_21_1_.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5cb/32su28rffewu2z1boqi1ta2l9enhudt9/800_800_0/Image_28_1_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-ak-2-molle-besshum_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/bd9/yfemc04w49brljfili1nqdojn2ov23mv/800_800_0/Image_21_1_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-ak-2-molle-besshum_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_dump",
+      "slug": "sumka-sbm-ak",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_sbm_ak_s_utyazhkoy/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка СБМ АК с утяжкой",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 1900,
+        "price_rub_max": 1900
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2000,
+          "price_rub_max": 2000
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2000,
+          "price_rub_max": 2000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 1900,
+          "price_rub_max": 1900
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1900,
+          "price_rub_max": 1900
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1900,
+          "price_rub_max": 1900
+        }
+      ],
+      "price_rub": 1900,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/4fc/6h121hrkzxeg9vyyxsod765wyoieo5we/800_800_0/Sumka_SBM_AK_Spektr._Kachanov_Anton._S_vatermarkoy.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/4fc/6h121hrkzxeg9vyyxsod765wyoieo5we/800_800_0/Sumka_SBM_AK_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-sbm-ak_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_med",
+      "slug": "aptechka-mr-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/aptechka_otryvnaya_mr_molle/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Аптечка отрывная MR MOLLE",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+        "price_rub_min": 2600,
+        "price_rub_max": 2600
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2600,
+          "price_rub_max": 2600
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2600,
+          "price_rub_max": 2600
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        }
+      ],
+      "price_rub": 2600,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8d3/2056fh246spjw6awul79w33o10kk3x9q/800_800_0/5213312101269576348.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/025/anr194q3etk3z5e8vza9xjtp2c8mv874/800_800_0/5213312101269576343.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/8d3/2056fh246spjw6awul79w33o10kk3x9q/800_800_0/5213312101269576348.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-mr-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/025/anr194q3etk3z5e8vza9xjtp2c8mv874/800_800_0/5213312101269576343.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-mr-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_open",
+      "slug": "sumka-akm-3-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_3_molle_bez_klapana/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка АКМ 3 MOLLE без клапана",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 2400,
+        "price_rub_max": 2400
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2600,
+          "price_rub_max": 2600
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2600,
+          "price_rub_max": 2600
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        }
+      ],
+      "price_rub": 2400,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4ab/8i1qvscqz9wi9jb6ov0u1se1qawxsh2w/800_800_0/WhatsApp_Image_2025_12_12_at_18.51.46.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/4ab/8i1qvscqz9wi9jb6ov0u1se1qawxsh2w/800_800_0/WhatsApp_Image_2025_12_12_at_18.51.46.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-3-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_open",
+      "slug": "sumka-akm-2-raid",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_2_raid_molle_bez_klapana_i_s_utyazhkoy/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка АКМ 2 RAID MOLLE без клапана и с утяжкой",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+        "price_rub_min": 2200,
+        "price_rub_max": 2200
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2400,
+          "price_rub_max": 2400
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        }
+      ],
+      "price_rub": 2200,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/9c9/0nii0cnl1ly7sf5ut98jop3wtvgevswd/800_800_0/Sumka_AKM_2_RAID_MOLLE_bez_klapana_i_s_utyazhkoy_Oliva._Kachanov_Anton._S_vatermarkoy_2.1.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/017/qbn3iye8fj13wqsm8c3gsvpoxd037byq/800_800_0/Sumka_AKM_2_RAID_MOLLE_bez_klapana_i_s_utyazhkoy_Oliva._Kachanov_Anton._S_vatermarkoy_1.2.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/9c9/0nii0cnl1ly7sf5ut98jop3wtvgevswd/800_800_0/Sumka_AKM_2_RAID_MOLLE_bez_klapana_i_s_utyazhkoy_Oliva._Kachanov_Anton._S_vatermarkoy_2.1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-2-raid_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/017/qbn3iye8fj13wqsm8c3gsvpoxd037byq/800_800_0/Sumka_AKM_2_RAID_MOLLE_bez_klapana_i_s_utyazhkoy_Oliva._Kachanov_Anton._S_vatermarkoy_1.2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-2-raid_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_open",
+      "slug": "sumka-akm-2-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_2_molle_bez_klapana/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка АКМ 2 MOLLE без клапана",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 2100,
+        "price_rub_max": 2100
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        }
+      ],
+      "price_rub": 2100,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/b73/qs62grjj5sv4yrg3eokbcnxvdbjw88qy/800_800_0/Sumka_AKM_2_MOLLE_bez_klapana_Spektr._Kachanov_Anton._S_vatermarkoy.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/b73/qs62grjj5sv4yrg3eokbcnxvdbjw88qy/800_800_0/Sumka_AKM_2_MOLLE_bez_klapana_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-2-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_open",
+      "slug": "sumka-akm-1-raid",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_1_raid_molle_bez_klapana_i_s_utyazhkoy/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка АКМ 1 RAID MOLLE без клапана и с утяжкой",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+        "price_rub_min": 1600,
+        "price_rub_max": 1600
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 1700,
+          "price_rub_max": 1700
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1600,
+          "price_rub_max": 1600
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1700,
+          "price_rub_max": 1700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 1600,
+          "price_rub_max": 1600
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1600,
+          "price_rub_max": 1600
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1600,
+          "price_rub_max": 1600
+        }
+      ],
+      "price_rub": 1600,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/f9f/j4ms065x41v1qj3lpb5p207fryjccgy1/800_800_0/attachment_22.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/f9f/j4ms065x41v1qj3lpb5p207fryjccgy1/800_800_0/attachment_22.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-1-raid_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_grenade",
+      "slug": "sumka-prg-2-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_prg_2_molle_s_besshumnoy_zastyezhkoy/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка ПРГ 2 MOLLE с бесшумной застёжкой",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 2300,
+        "price_rub_max": 2300
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2500,
+          "price_rub_max": 2500
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2500,
+          "price_rub_max": 2500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2300,
+          "price_rub_max": 2300
+        }
+      ],
+      "price_rub": 2300,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/dc9/b5gpw7al77kxis7s896qytglrc66s9k7/800_800_0/Sumka_PRG_2_MOLLE_s_besshumnoy_zastyezhkoy_Spektr._Kachanov_Anton._S_vatermarkoy.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/dc9/b5gpw7al77kxis7s896qytglrc66s9k7/800_800_0/Sumka_PRG_2_MOLLE_s_besshumnoy_zastyezhkoy_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-prg-2-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_ak_open",
+      "slug": "sumka-akm-1-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_1_molle_bez_klapana/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка АКМ 1 MOLLE без клапана",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 1200,
+        "price_rub_max": 1200
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1300,
+          "price_rub_max": 1300
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 1200,
+          "price_rub_max": 1200
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 1300,
+          "price_rub_max": 1300
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 1200,
+          "price_rub_max": 1200
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1200,
+          "price_rub_max": 1200
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 1200,
+          "price_rub_max": 1200
+        }
+      ],
+      "price_rub": 1200,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/0d4/18u68ci9t8mgb1ksqlztmyhz3nc3t0nx/800_800_0/Sumka_AKM_1_MOLLE_bez_klapana_Spektr._Kachanov_Anton._S_vatermarkoypng.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/0d4/18u68ci9t8mgb1ksqlztmyhz3nc3t0nx/800_800_0/Sumka_AKM_1_MOLLE_bez_klapana_Spektr._Kachanov_Anton._S_vatermarkoypng.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-1-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_combo",
+      "slug": "sumka-4ak-2rg-2rsp",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_4ak_2rg_2rsp_molle_s_knopkoy_lipuchkoy_i_utyazhkami/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка 4АК-2РГ-2РСП MOLLE с кнопкой, липучкой и утяжками",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 4000,
+        "price_rub_max": 4000
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 4000,
+          "price_rub_max": 4000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 4200,
+          "price_rub_max": 4200
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 4200,
+          "price_rub_max": 4200
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 4000,
+          "price_rub_max": 4000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 4000,
+          "price_rub_max": 4000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 4000,
+          "price_rub_max": 4000
+        }
+      ],
+      "price_rub": 4000,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/d6e/5087bffoqveg3h02t4ndgmvga2cjbpv0/800_800_0/Sumka_4AK_2RG_2RSP_MOLLE_s_knopkoy_lipuchkoy_i_utyazhkoy_Spektr._Kachanov_Anton._S_vatermarkoy.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/d6e/5087bffoqveg3h02t4ndgmvga2cjbpv0/800_800_0/Sumka_4AK_2RG_2RSP_MOLLE_s_knopkoy_lipuchkoy_i_utyazhkoy_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-4ak-2rg-2rsp_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "gaiters",
+      "slug": "gamashi",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/gamashi/?COLOR_REF=7",
+      "http_status": 200,
+      "title": "Гамаши",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre_SKWO",
+        "name": "Спектр СКВО",
+        "material": "Cordura 1000D и полиамидный ремень",
+        "price_rub_min": 3400,
+        "price_rub_max": 3400
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 3500,
+          "price_rub_max": 3500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 3500,
+          "price_rub_max": 3500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 3400,
+          "price_rub_max": 3400
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 3400,
+          "price_rub_max": 3400
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 3400,
+          "price_rub_max": 3400
+        }
+      ],
+      "price_rub": 3400,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/18a/q8tgr0m6tswrz0tvci4v1qfnw3pinbbm/800_800_0/GAMASHI_Spektr_SKVO._Kachanov_Anton._S_vatermarkoy.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/18a/q8tgr0m6tswrz0tvci4v1qfnw3pinbbm/800_800_0/GAMASHI_Spektr_SKVO._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/gamashi_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "pouch_utility",
+      "slug": "sumka-utiliti-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_utiliti_molle/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка УТИЛИТИ MOLLE",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+        "price_rub_min": 2200,
+        "price_rub_max": 2200
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "material": "Cordura Invista 6.6 IRR 500D и жаккардовый ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Cordura Invista 6.6 IRR 500D и полиамидный ремень",
+          "price_rub_min": 2200,
+          "price_rub_max": 2200
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Кордон 500D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Cordura 1000D и полиамидный ремень",
+          "price_rub_min": 2100,
+          "price_rub_max": 2100
+        }
+      ],
+      "price_rub": 2200,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/b95/fv3ob87n0atsi2ehu9upwpdin1ml2rp2/800_800_0/5238225063364991649.webp",
+        "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/a8e/xq279eiyv11r5g74kq09kmnxsabl73nx/800_800_0/5238225063364991651.webp"
+      ],
+      "group": "sso_igor_list",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/b95/fv3ob87n0atsi2ehu9upwpdin1ml2rp2/800_800_0/5238225063364991649.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-utiliti-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/a8e/xq279eiyv11r5g74kq09kmnxsabl73nx/800_800_0/5238225063364991651.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-utiliti-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "pantsir-pro-mod-2",
+      "url": "https://sso-mil.ru/catalog/komplekty/chekhol_dlya_nosheniya_bronepaneley_pantsir_pro_mod_2/?COLOR_REF=132&SIZE_REF=215",
+      "http_status": 200,
+      "title": "Чехол для ношения бронепанелей ПАНЦИРЬ PRO mod. 2",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 16500
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 17000
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 16500
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 16500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 17000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 16500
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 16500
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 16500
+        }
+      ],
+      "price_rub": 16500,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/e64/yelagfjqt36opgdd04txw66cjnb63adn/800_800_0/5384332038229400077.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/pantsir-pro-mod-2_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "headwear",
+      "slug": "beysbolka-kontraktor",
+      "url": "https://sso-mil.ru/catalog/beysbolka_kontraktor/beysbolka_kontraktor/",
+      "http_status": 200,
+      "title": "Бейсболка КОНТРАКТОР",
+      "color_ref": null,
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "material": "Rip-Stop",
+        "price_rub_min": 1100,
+        "price_rub_max": 1100
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Rip-Stop",
+          "price_rub_min": 1100,
+          "price_rub_max": 1100
+        }
+      ],
+      "price_rub": 1100,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/7b4/acjyl0gz74k1gsyo7917b0ilxoypwuyn/800_800_0/Beysbolka_KONTRAKTOR_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/bbd/35rrrr84ocp7wcrdv1hz6qyesqimir36/800_800_0/Beysbolka_KONTRAKTOR_Spektr._Kachanov_Anton._S_vatermarkoy_2.webp"
+      ],
+      "group": "sso_ustav",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/7b4/acjyl0gz74k1gsyo7917b0ilxoypwuyn/800_800_0/Beysbolka_KONTRAKTOR_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/beysbolka-kontraktor_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/bbd/35rrrr84ocp7wcrdv1hz6qyesqimir36/800_800_0/Beysbolka_KONTRAKTOR_Spektr._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/beysbolka-kontraktor_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "headwear",
+      "slug": "kepi-bdu",
+      "url": "https://sso-mil.ru/catalog/odezhda/kepi_bdu/?COLOR_REF=8&SIZE_REF=19",
+      "http_status": 200,
+      "title": "Кепи BDU",
+      "color_ref": "8",
+      "color_selected": {
+        "code": "MoxRS",
+        "name": "A-Tacs FG (Rip-Stop)",
+        "material": "Rip-Stop",
+        "price_rub_min": 1000,
+        "price_rub_max": 1000
+      },
+      "color_selected_note": "COLOR_REF не раскрывается сайтом в HTML — расцветка подобрана по смыслу (57/7/4/28/8→Спектр-группа, 132→Олива); проверить у Игоря",
+      "colors_available": [
+        {
+          "code": "MoxRS",
+          "name": "A-Tacs FG (Rip-Stop)",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "Moh_Panacea",
+          "name": "A-Tacs FG (Панацея)",
+          "material": "Панацея",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "material": "Панацея с армированной нитью",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "Spektre_Panacea",
+          "name": "Спектр (Панацея)",
+          "material": "Панацея",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "SpektreRS",
+          "name": "Спектр (Rip-Stop)",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "vudland",
+          "name": "Woodland",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "Werewolf",
+          "name": "Вервольф",
+          "material": "Полигон",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "IZLOM",
+          "name": "Излом",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "olivapesok",
+          "name": "Олива песочка",
+          "material": "Rip-Stop",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        },
+        {
+          "code": "hakipalatka",
+          "name": "Хаки",
+          "material": "Палаточное полотно",
+          "price_rub_min": 1000,
+          "price_rub_max": 1000
+        }
+      ],
+      "price_rub": 1000,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/df7/nqtgjhx0vhs7io3k71eug8bquy3yglgm/800_800_0/Kepi_BDU_Mokh_rip_stop_._Kachanov_Anton._S_vatermarkoy.webp",
+        "https://sso-mil.ru/upload/resize_cache/iblock/552/c4peq7ndf4ssqavmrwcp86fjx8a49nmj/800_800_0/Kepi_BDU_Mokh_rip_stop_._Kachanov_Anton._S_vatermarkoy_2.webp"
+      ],
+      "group": "sso_ustav",
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/df7/nqtgjhx0vhs7io3k71eug8bquy3yglgm/800_800_0/Kepi_BDU_Mokh_rip_stop_._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kepi-bdu_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/552/c4peq7ndf4ssqavmrwcp86fjx8a49nmj/800_800_0/Kepi_BDU_Mokh_rip_stop_._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kepi-bdu_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "goggles_open",
+      "slug": "ochki-pmx-g-4610st",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/ochki_strelkovye_pmx_g_4610st_prozrachnaya_linza/",
+      "http_status": 200,
+      "title": "Очки стрелковые PMX Recon G-4610ST прозрачная линза",
+      "price_rub": 950,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/357/40uwruwjyfo3y4f1w2o4xsol0x0d7t0f/68_68_140cd750bba9870f18aada2478b24840a/G_4610S.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/357/40uwruwjyfo3y4f1w2o4xsol0x0d7t0f/392_289_140cd750bba9870f18aada2478b24840a/G_4610S.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/357/40uwruwjyfo3y4f1w2o4xsol0x0d7t0f/68_68_140cd750bba9870f18aada2478b24840a/G_4610S.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/357/40uwruwjyfo3y4f1w2o4xsol0x0d7t0f/392_289_140cd750bba9870f18aada2478b24840a/G_4610S.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/ochki-pmx-g-4610st_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "goggles_open",
+      "slug": "ochki-pmx-g-4680s-smoke",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/ochki_strelkovye_pmx_g_4680s_zerkalno_seraya_linza/",
+      "http_status": 200,
+      "title": "Очки стрелковые PMX Recon G-4680S зеркально серая линза",
+      "price_rub": 950,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/b26/y1rh1pfq7i4xk512kaetdmv9uh1khuaq/68_68_140cd750bba9870f18aada2478b24840a/2022_12_23_11_51_23.png",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/b26/y1rh1pfq7i4xk512kaetdmv9uh1khuaq/392_289_140cd750bba9870f18aada2478b24840a/2022_12_23_11_51_23.png"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/b26/y1rh1pfq7i4xk512kaetdmv9uh1khuaq/68_68_140cd750bba9870f18aada2478b24840a/2022_12_23_11_51_23.png",
+          "path": "/workspace/br-kit-builder/catalog/photos/ochki-pmx-g-4680s-smoke_1.png",
+          "ok": true
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/b26/y1rh1pfq7i4xk512kaetdmv9uh1khuaq/392_289_140cd750bba9870f18aada2478b24840a/2022_12_23_11_51_23.png",
+          "path": "/workspace/br-kit-builder/catalog/photos/ochki-pmx-g-4680s-smoke_2.png",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "goggles_closed",
+      "slug": "ochki-amparo-premium-dual",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/ochki_amparo_premium_s_dvoynoy_linzoy/",
+      "http_status": 200,
+      "title": "Очки АМПАРО Premium с Двойной линзой черный ремешок",
+      "price_rub": 2950,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/61b/dw27e60ybc807680mvpci25o7eay1nap/68_68_140cd750bba9870f18aada2478b24840a/Ochki-AMPARO-Premium-s-Dvoynoy-linzoy-chernyy-remeshok-1.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/61b/dw27e60ybc807680mvpci25o7eay1nap/392_289_140cd750bba9870f18aada2478b24840a/Ochki-AMPARO-Premium-s-Dvoynoy-linzoy-chernyy-remeshok-1.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/61b/dw27e60ybc807680mvpci25o7eay1nap/68_68_140cd750bba9870f18aada2478b24840a/Ochki-AMPARO-Premium-s-Dvoynoy-linzoy-chernyy-remeshok-1.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/61b/dw27e60ybc807680mvpci25o7eay1nap/392_289_140cd750bba9870f18aada2478b24840a/Ochki-AMPARO-Premium-s-Dvoynoy-linzoy-chernyy-remeshok-1.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/ochki-amparo-premium-dual_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "goggles_mesh",
+      "slug": "ochki-pmx-gb27wmd-setka",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/ochki_strelkovye_pmx_hard_gb27wmd_setka_metallicheskaya/",
+      "http_status": 200,
+      "title": "Очки стрелковые PMX Hard GB27WMD сетка металлическая",
+      "price_rub": 3150,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/150/oolgp3h0xf5ctdz0eqjs5l0g0exvzpz8/68_68_140cd750bba9870f18aada2478b24840a/GB27WMD.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/150/oolgp3h0xf5ctdz0eqjs5l0g0exvzpz8/392_289_140cd750bba9870f18aada2478b24840a/GB27WMD.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/150/oolgp3h0xf5ctdz0eqjs5l0g0exvzpz8/68_68_140cd750bba9870f18aada2478b24840a/GB27WMD.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/150/oolgp3h0xf5ctdz0eqjs5l0g0exvzpz8/392_289_140cd750bba9870f18aada2478b24840a/GB27WMD.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/ochki-pmx-gb27wmd-setka_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "radiomir66.ru",
+      "slot": "radio",
+      "slug": "baofeng-uv-5r-rm66",
+      "url": "https://radiomir66.ru/katalog/radiostations/radiostation/baofeng-uv-5r-8w.html",
+      "http_status": 200,
+      "title": "Рация Baofeng UV-5R 8Вт 3 режима мощности",
+      "price_rub": 2150,
+      "photo_urls": [
+        "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv5r-8w_1-500x500.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv5r-8w_1-500x500.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/baofeng-uv-5r-rm66_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "radiomir66.ru",
+      "slot": "radio",
+      "slug": "baofeng-uv-82-rm66",
+      "url": "https://radiomir66.ru/katalog/radiostations/radiostation/baofeng-uv-82-4w.html",
+      "http_status": 200,
+      "title": "Рация Baofeng UV-82 5W",
+      "price_rub": 1970,
+      "photo_urls": [
+        "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv82_5w_1-500x500.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv82_5w_1-500x500.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/baofeng-uv-82-rm66_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "radiomir66.ru",
+      "slot": "radio",
+      "slug": "baofeng-uv-16-rm66",
+      "url": "https://radiomir66.ru/katalog/radiostations/radiostation/baofeng-uv16.html",
+      "http_status": 200,
+      "title": "Рация Baofeng UV-16 Plus в ударопрочном корпусе, 8 Вт, 136-174 / 400-520 МГц, IP68",
+      "price_rub": 2690,
+      "photo_urls": [
+        "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv16_1-500x500.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://radiomir66.ru/image/cache/catalog/RADIOSTATION/RADIOSTATION/uv16_1-500x500.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/baofeng-uv-16-rm66_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "radio",
+      "slug": "baofeng-uv-9r-a66",
+      "url": "https://www.airsoft66.ru/catalog/ratsii_i_garnitury_1/ratsii/radiostantsiya_baofeng_uv_9r/",
+      "http_status": 200,
+      "title": "Радиостанция BaoFeng UV-9R",
+      "price_rub": 3200,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/b21/68_68_140cd750bba9870f18aada2478b24840a/BaoFeng-UV_9R.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/b21/392_289_140cd750bba9870f18aada2478b24840a/BaoFeng-UV_9R.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/b21/68_68_140cd750bba9870f18aada2478b24840a/BaoFeng-UV_9R.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/b21/392_289_140cd750bba9870f18aada2478b24840a/BaoFeng-UV_9R.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/baofeng-uv-9r-a66_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "fidemactive.ru",
+      "slot": "headset",
+      "slug": "fidem-gg1",
+      "url": "https://fidemactive.ru/garnitury/tproduct/548047264-510825312791-garnitura-gg1",
+      "http_status": 200,
+      "title": "Гарнитура ГГ1",
+      "price_rub": 3700,
+      "photo_urls": [
+        "https://static.tildacdn.com/stor6365-3636-4639-a139-653362626463/39221795.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://static.tildacdn.com/stor6365-3636-4639-a139-653362626463/39221795.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/fidem-gg1_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "fidemactive.ru",
+      "slot": "ptt",
+      "slug": "fidem-m4",
+      "url": "https://fidemactive.ru/tangenty/tproduct/548117418-365887727041-tangenta-m4",
+      "http_status": 200,
+      "title": "Тангента М4",
+      "price_rub": 4200,
+      "photo_urls": [
+        "https://static.tildacdn.com/stor6161-3663-4166-b032-373338303063/11507895.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://static.tildacdn.com/stor6161-3663-4166-b032-373338303063/11507895.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/fidem-m4_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "headset_active",
+      "slug": "earmor-me4-olive",
+      "url": "https://www.airsoft66.ru/catalog/ratsii_i_garnitury_1/aktivnye_naushniki/aktivnye_naushniki_earmor_me4_ce_olive/",
+      "http_status": 200,
+      "title": "Активные наушники EARMOR ME4 GN Olive",
+      "price_rub": 12650,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/1b0/j31x2xoqp9pt0gc6jzqwsfmyf7n3dqzc/68_68_140cd750bba9870f18aada2478b24840a/11.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/1b0/j31x2xoqp9pt0gc6jzqwsfmyf7n3dqzc/392_289_140cd750bba9870f18aada2478b24840a/11.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/1b0/j31x2xoqp9pt0gc6jzqwsfmyf7n3dqzc/68_68_140cd750bba9870f18aada2478b24840a/11.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/1b0/j31x2xoqp9pt0gc6jzqwsfmyf7n3dqzc/392_289_140cd750bba9870f18aada2478b24840a/11.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/earmor-me4-olive_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "headset_active",
+      "slug": "comtac-ii-z-tactical-fg",
+      "url": "https://www.airsoft66.ru/catalog/ratsii_i_garnitury_1/aktivnye_naushniki/garnitura_naushniki_s_mikrofonom_comtac_ii_z_tactical_fg/",
+      "http_status": 200,
+      "title": "Активные наушники Z-Tactical Comtac II с микрофоном Z041-FG",
+      "price_rub": 4900,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/568/68_68_140cd750bba9870f18aada2478b24840a/Garnitura-naushniki-s-mikrofonom-Comtac-II-Z_Tactical-FG.jpg",
+        "https://www.airsoft66.ru/upload/resize_cache/iblock/568/392_289_140cd750bba9870f18aada2478b24840a/Garnitura-naushniki-s-mikrofonom-Comtac-II-Z_Tactical-FG.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/568/68_68_140cd750bba9870f18aada2478b24840a/Garnitura-naushniki-s-mikrofonom-Comtac-II-Z_Tactical-FG.jpg",
+          "path": null,
+          "ok": false
+        },
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/568/392_289_140cd750bba9870f18aada2478b24840a/Garnitura-naushniki-s-mikrofonom-Comtac-II-Z_Tactical-FG.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/comtac-ii-z-tactical-fg_2.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "slot": "headset_single",
+      "slug": "bowman-elite-ii-black",
+      "url": "https://www.airsoft66.ru/catalog/ratsii_i_garnitury_1/garnitury_dlya_ratsiy/garnitura_naushnik_s_mikrofonom_bowman_elite_ii_black/",
+      "http_status": 200,
+      "title": "Гарнитура Z-Tactical Bowman Elite II Наушник с микрофоном Z027-BK",
+      "price_rub": 1450,
+      "photo_urls": [
+        "https://www.airsoft66.ru/upload/dev2fun_opengraph/40d/40daac64e2e508468049554782eda66e.jpg"
+      ],
+      "group": "shop_extra",
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/dev2fun_opengraph/40d/40daac64e2e508468049554782eda66e.jpg",
+          "path": "/workspace/br-kit-builder/catalog/photos/bowman-elite-ii-black_1.jpg",
+          "ok": false
+        }
+      ],
+      "photo_status": "заглушка магазина (логотип airsoft66), реального фото нет"
+    },
+    {
+      "source": "airsoft-rus.ru",
+      "group": "ustav_shop",
+      "slot": "helmet",
+      "slug": "helmet-wosport-fast-od",
+      "url": "https://airsoft-rus.ru/catalog/1073/25478/",
+      "http_status": "403 для curl; страница прочитана через веб-просмотр",
+      "title": "Шлем WoSporT Ops Core FAST Carbon OD (HL-06-PJ-OD)",
+      "price_rub": 3680,
+      "price_rub_old": 4980,
+      "stock": "в наличии",
+      "photo_urls": [],
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "airsoft-rus.ru",
+      "group": "ustav_shop",
+      "slot": "headset_active",
+      "slug": "garnitura-wosport",
+      "url": "https://airsoft-rus.ru/catalog/1134/339099/",
+      "http_status": "403 для curl; страница прочитана через веб-просмотр",
+      "title": "Активные наушники WoSporT TAN (HD-11-T)",
+      "price_rub": 7350,
+      "price_rub_old": 11550,
+      "stock": "в наличии",
+      "photo_urls": [],
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "airsoft-rus.ru",
+      "group": "ustav_shop",
+      "slot": "ptt",
+      "slug": "tangenta-analog-ar",
+      "url": "https://airsoft-rus.ru/catalog/1134/20684/",
+      "http_status": "403 для curl; страница прочитана через веб-просмотр",
+      "title": "Кнопка РТТ WoSporT U-94 для рации (HD-PTT-U94-KW-BK)",
+      "price_rub": 1360,
+      "price_rub_old": 2060,
+      "stock": "в наличии",
+      "photo_urls": [],
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_ak_closed",
+      "slug": "sumka-akm-2-modulnyy",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_akm_2_molle_modulnyy_so_syemnym_reguliruemym_po_vysote_klapanom/?COLOR_REF=4",
+      "http_status": 200,
+      "title": "Сумка АКМ 2 MOLLE МОДУЛЬНЫЙ со съёмным, регулируемым по высоте клапаном",
+      "color_ref": "4",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2700
+      },
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 2700
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2900
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 2900
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2700
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2700
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2700
+        }
+      ],
+      "price_rub": 2700,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/080/abxwrs2flcaxkw2bvx7vqhldwwdyy48d/800_800_0/Sumki_AKM_2_MOLLE_MODULNYY_so_syemnym_klapanom_i_utyazhkami_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-akm-2-modulnyy_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_ak_closed",
+      "slug": "sumka-1ak103-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_1ak103_molle_s_knopkami_lipuchkoy_i_utyazhkoy/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Сумка 1АК103 MOLLE с кнопками, липучкой и утяжкой",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 1600
+      },
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 1700
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 1600
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 1700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 1600
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 1600
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 1600
+        }
+      ],
+      "price_rub": 1600,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/9bb/l25gr6pdd2uvcv3pszqp3g120gqcs50f/800_800_0/Sumka_1AK103_MOLLE_s_knopkami_i_lipuchkoy_Mokh._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-1ak103-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/875/ger4tk8a6z7g3q0oecl71qbv7no97ggl/800_800_0/Sumka_1AK103_MOLLE_s_knopkami_i_lipuchkoy_Mokh._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-1ak103-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_buttpack",
+      "slug": "sumka-spp-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_spp_molle_s_fasteksami/?COLOR_REF=7",
+      "http_status": 200,
+      "title": "Сумка СПП MOLLE с фастексами",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 4000
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 4200
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 4000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 4200
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 4000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 4000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 4000
+        }
+      ],
+      "price_rub": 4000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/844/753i1br5r10696z7z4z1bkwxabez3slb/800_800_0/Sumka_SPP_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-spp-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/79b/wwemb10ayca9n0xhtuf623yr67b4dncq/800_800_0/Sumka_SPP_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy_1.2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-spp-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_med",
+      "slug": "aptechka-bolshaya-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/aptechka_otryvnaya_bolshaya_molle/?COLOR_REF=7",
+      "http_status": 200,
+      "title": "Аптечка отрывная БОЛЬШАЯ MOLLE",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 3000
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 3200
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 3000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 3200
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 3000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 3000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 3000
+        }
+      ],
+      "price_rub": 3000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/fe1/w7ugd3xpf9f4jhwn8bl6d3ldu4hqayao/800_800_0/Aptechka_BOLSHAYA_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-bolshaya-molle_1.webp",
+          "ok": true
+        },
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/ff0/er8dbtgdw2dzezd5z9fi6157bl4om3nf/800_800_0/Aptechka_BOLSHAYA_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy_2.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/aptechka-bolshaya-molle_2.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "holster",
+      "slug": "kobura-kp-pm-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/kobura_kp_pm_molle_bez_klapana/",
+      "http_status": 200,
+      "title": "Кобура КП ПМ MOLLE без клапана",
+      "color_ref": "",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2100
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2100
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2100
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2100
+        }
+      ],
+      "price_rub": 2100,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/d07/rzkvv0hytmdw5vhtkek3gfywtg9v5b2m/800_800_0/Kobura_KP_PM_MOLLE_bez_klapana_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kobura-kp-pm-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "holster",
+      "slug": "kobura-kp-1-pya-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/kobura_kp_1_pya_molle_bez_klapana/?COLOR_REF=7&SIZE_REF=88",
+      "http_status": 200,
+      "title": "Кобура КП 1 ПЯ MOLLE без клапана",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2300
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 2400
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2400
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2300
+        }
+      ],
+      "price_rub": 2300,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/95b/hbspr80w1mjqolpiwpvs9kj575iy9h1a/800_800_0/Kobura_KP_1_PYA_MOLLE_Spektr_pravaya_._Kachanov_Anton._S_vatermarkoy._Podpisano_pod_kakuyu_ruku.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kobura-kp-1-pya-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_utility",
+      "slug": "sumka-utiliti-2-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_utiliti_2_molle/?COLOR_REF=7",
+      "http_status": 200,
+      "title": "Сумка УТИЛИТИ 2 MOLLE",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 1900
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 2000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 1900
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 1900
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 1900
+        }
+      ],
+      "price_rub": 1900,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/83c/zf0qsne87h9xvelbce1emuxgnoluvrv2/800_800_0/Sumka_UTILITI_2_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy_2.1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-utiliti-2-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "holster",
+      "slug": "kobura-kp-vektor-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/kobura_kp_vektor_molle_bez_klapana/?COLOR_REF=7&SIZE_REF=88",
+      "http_status": 200,
+      "title": "Кобура КП ВЕКТОР MOLLE без клапана",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2100
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2300
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2100
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2100
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2100
+        }
+      ],
+      "price_rub": 2100,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/03a/sq3r5zpjc4b17vhjh6d99e2exk3yj2ii/800_800_0/Kobura_KP_VETKOR_MOLLE_bez_klapana_Spektr_pravaya_._Kachanov_Anton._S_vatermarkoy._Podpisano_pod_kakuyu_ruku.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/kobura-kp-vektor-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_pkm",
+      "slug": "sumka-pkm-1-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/sumka_pkm_1_molle_s_besshumnoy_zastyezhkoy/?COLOR_REF=7",
+      "http_status": 200,
+      "title": "Сумка ПКМ 1 MOLLE с бесшумной застёжкой",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2400
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 2500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2400
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2400
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2400
+        }
+      ],
+      "price_rub": 2400,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/fed/jwaghiout33ns08uhfpenzr8kb7dtk83/800_800_0/Sumka_PKM_1_MOLLE_Spektr._Kachanov_Anton._S_vatermarkoy.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-pkm-1-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "bronezhilet-strike",
+      "url": "https://sso-mil.ru/catalog/komplekty/korsetnyy_bronezhilet_strike/?COLOR_REF=132&SIZE_REF=259",
+      "http_status": 200,
+      "title": "Корсетный бронежилет STRIKE",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "price_rub_min": 22000
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 22000
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 22000
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 22000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 22000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 21000
+        }
+      ],
+      "price_rub": 22000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/bbc/eznq3g6u9ab6vx6z76asrw31rwgul5di/800_800_0/5213312101269576350.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/bronezhilet-strike_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "backpack",
+      "slug": "ryukzak-adler",
+      "url": "https://sso-mil.ru/catalog/ryukzaki/ryukzak_adler/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Рюкзак АДЛЕР",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 12000
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 12500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 12500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 12000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 12000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 12000
+        }
+      ],
+      "price_rub": 12000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/f22/kbjt6sohxj2wcoiqnijbgpqy8j6ec7xs/800_800_0/Ryukzak_ADLER_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/ryukzak-adler_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "backpack",
+      "slug": "ryukzak-bobr-m",
+      "url": "https://sso-mil.ru/catalog/ryukzaki/ryukzak_bobr_m/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Рюкзак БОБР М",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 12000
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 12500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 12500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 12000
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 12000
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 12000
+        }
+      ],
+      "price_rub": 12000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/f1a/6yizjgowi9942q93rkf080utmz2dej7z/800_800_0/Ryukzak_BOBR_M_Spektr._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/ryukzak-bobr-m_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "backpack",
+      "slug": "ryukzak-minimap-molle",
+      "url": "https://sso-mil.ru/catalog/komplekty/ryukzak_minimap_molle/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Рюкзак MINIMAP MOLLE",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 6500
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 6700
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 6700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 6500
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 6500
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 6500
+        }
+      ],
+      "price_rub": 6500,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/072/m65fr6mx072aq2pt5x9eq6d8o44a1n31/800_800_0/5361698256364182479.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/ryukzak-minimap-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "backpack",
+      "slug": "ryukzak-map-molle",
+      "url": "https://sso-mil.ru/catalog/komplekty/ryukzak_map_molle/?COLOR_REF=57",
+      "http_status": 200,
+      "title": "Рюкзак MAP MOLLE",
+      "color_ref": "57",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 7400
+      },
+      "colors_available": [
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 7600
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 7600
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 7400
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 7400
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 7400
+        }
+      ],
+      "price_rub": 7400,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/80a/cw31zfqxhvnp9lct66rihey5mnzniitj/800_800_0/Ryukzak_MAP_MOLLE_A_Tacs_FG._Kachanov_Anton._S_vatermarkoy_1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/ryukzak-map-molle_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_admin",
+      "slug": "admin-podsumok-vektor",
+      "url": "https://sso-mil.ru/catalog/komplekty/administrativnyy_podsumok_vektor/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Административный подсумок ВЕКТОР",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "price_rub_min": 2700
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 2700
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 2600
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2600
+        }
+      ],
+      "price_rub": 2700,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/b94/drhbd4akqfq6ydbouna3nb673oogzqc8/800_800_0/5319186158967264429.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/admin-podsumok-vektor_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "pouch_utility",
+      "slug": "sumka-grom-pro",
+      "url": "https://sso-mil.ru/catalog/komplekty/sumka_grom_pro/?COLOR_REF=132",
+      "http_status": 200,
+      "title": "Сумка ГРОМ PRO",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2500
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 2600
+        },
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 2500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2600
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2500
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2500
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2500
+        }
+      ],
+      "price_rub": 2500,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/e8c/27y9tqb5209g1doc9qika0ir8gzeeyfe/800_800_0/WhatsApp_Image_2025_11_24_at_18.55.14_16_.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/sumka-grom-pro_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "raider-m",
+      "url": "https://sso-mil.ru/catalog/komplekty/modulnay_korsetnaya_sistema_raider_m_2_razmer_plit/?COLOR_REF=132&SIZE_REF=658",
+      "http_status": 200,
+      "title": "Модульная корсетная система RAIDER M (2 размер плит)",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "price_rub_min": 19500
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 19500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 19500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 19500
+        }
+      ],
+      "price_rub": 19500,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/efe/y8f6vkmli8yx3u1bsjuimryrsevpbiqf/800_800_0/5420332432629635754.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/raider-m_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "phoenix-2-0-m",
+      "url": "https://sso-mil.ru/catalog/komplekty/adaptivnaya_modulnaya_sistema_phoenix_2_0_m_2_razmer_plit/?COLOR_REF=132&SIZE_REF=630",
+      "http_status": 200,
+      "title": "Адаптивная модульная система PHOENIX 2.0 M (2 размер плит)",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Multicam_gk",
+        "name": "Multicam",
+        "price_rub_min": 18000
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 18000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 18000
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 18000
+        }
+      ],
+      "price_rub": 18000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/resize_cache/iblock/cde/l5mujvqkgmbf5uy8r30r2k82kxodygei/800_800_0/5420578937982620551.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/phoenix-2-0-m_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "pantsir-3-2",
+      "url": "https://sso-mil.ru/catalog/bronezhilety/chekhol_dlya_nosheniya_bronepaneley_pantsir_3_2/?COLOR_REF=132&SIZE_REF=66",
+      "http_status": 200,
+      "title": "Чехол для ношения бронепанелей ПАНЦИРЬ 3.2",
+      "color_ref": "132",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 14500
+      },
+      "colors_available": [
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 14500
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 14500
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 14500
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 14500
+        },
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 14500
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 14500
+        }
+      ],
+      "price_rub": 14500,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/d09/d6400havn7erh16tkph71biv8z82gws0/800_800_0/5417996331197862456.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/pantsir-3-2_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "sso-mil.ru",
+      "group": "sso_igor_list",
+      "slot": "plate_carrier",
+      "slug": "fenix",
+      "url": "https://sso-mil.ru/catalog/komplekty/adaptivnaya_modulnaya_sistema_fenix/?COLOR_REF=7&SIZE_REF=226",
+      "http_status": 200,
+      "title": "Адаптивная модульная система FENIX",
+      "color_ref": "7",
+      "color_selected": {
+        "code": "multicam",
+        "name": "Мультикам",
+        "price_rub_min": 15000
+      },
+      "colors_available": [
+        {
+          "code": "multicam",
+          "name": "Мультикам",
+          "price_rub_min": 15000
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 14000
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 15000
+        }
+      ],
+      "price_rub": 15000,
+      "photos": [
+        {
+          "url": "https://sso-mil.ru/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5b8/pxd52j663g3o9vwcgi3h6832hb5ecyx9/800_800_0/1.webp",
+          "path": "/workspace/br-kit-builder/catalog/photos/fenix_1.webp",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "gloves",
+      "tier": "Доступный",
+      "slug": "gloves-olive-knuckle",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/perchatki_takticheskie/perchatki_takticheskie_s_zashchitoy_kostyashek_olive_l/",
+      "http_status": 200,
+      "title": "Перчатки тактические с защитой костяшек Olive L",
+      "price_rub": 1250,
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/924/zg7aa3y7hb6tmrlc9ve3wi0igt89u92r/68_68_140cd750bba9870f18aada2478b24840a/Perchatki-takticheskie-s-zashchitoy-kostyashek-Olive.jpg",
+          "path": null,
+          "ok": false
+        }
+      ],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "gloves",
+      "tier": "Средний",
+      "slug": "gloves-force-time",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/perchatki_takticheskie/perchatki_force_time_tactics_light_tsvet_chernyy_razmer_s/",
+      "http_status": 200,
+      "title": "Перчатки Force Time Tactics Light цвет Черный размер S",
+      "price_rub": 2990,
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/049/d6voqjmulu7emgdpubdtrh3ly9z4qkrx/68_68_140cd750bba9870f18aada2478b24840a/Perchatki-Force-Time-Tactics-Light-tsvet-CHernyy-1.jpg",
+          "path": null,
+          "ok": false
+        }
+      ],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "gloves",
+      "tier": "Премиум",
+      "slug": "gloves-mechanix-fastfit",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/perchatki_takticheskie/perchatki_mechanix_fastfit_tab_glove_black_l/",
+      "http_status": 200,
+      "title": "Перчатки Mechanix Fastfit Tab Glove Black L",
+      "price_rub": 3350,
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/652/68_68_140cd750bba9870f18aada2478b24840a/Perchatki-Mechanix-Fastfit-Tab-Glove-Black.jpg",
+          "path": null,
+          "ok": false
+        }
+      ],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_combat",
+      "tier": "Доступный",
+      "slug": "boots-combat-a66-mid",
+      "url": "https://www.airsoft66.ru/catalog/odezhda_militari/obuv_takticheskaya/botinki_takticheskie_srednie_black_r_42/",
+      "http_status": 200,
+      "title": "Ботинки тактические средние Black р.42",
+      "price_rub": 5500,
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/5ea/60wnpwfxbkedcyqz35umemrxzebppff6/68_68_140cd750bba9870f18aada2478b24840a/2022_12_16_17_05_07.png",
+          "path": "/workspace/br-kit-builder/catalog/photos/boots-combat-a66-mid_1.jpg",
+          "ok": true
+        }
+      ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "www.splav.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_combat",
+      "tier": "Средний",
+      "slug": "boots-combat-alment-aphelion",
+      "url": "https://www.splav.ru/products/botinki-trekkingovye-alment-mod-aphelion-s-membranoy-kor/",
+      "http_status": 200,
+      "title": "Ботинки треккинговые Alment мод. Aphelion с мембраной кор.",
+      "price_rub": 27890,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.splav.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_combat",
+      "tier": "Премиум",
+      "slug": "boots-combat-asolo-nuptse",
+      "url": "https://www.splav.ru/products/botinki-dlya-trekkinga-vysokie-kozh-b12036-asolo-nuptse-gv-mm-brown/",
+      "http_status": 200,
+      "title": "Ботинки B12036 Asolo Nuptse GV MM Brown",
+      "price_rub": 33830,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.airsoft66.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_trekking",
+      "tier": "Доступный",
+      "slug": "boots-trek-a66-olive",
+      "url": "https://www.airsoft66.ru/catalog/odezhda_militari/obuv_takticheskaya/botinki_takticheskie_nizkie_olive_r_45/",
+      "http_status": 200,
+      "title": "Ботинки тактические низкие Olive р.45",
+      "price_rub": 3950,
+      "photos": [
+        {
+          "url": "https://www.airsoft66.ru/upload/resize_cache/iblock/585/layih7ncv7ek8qrel2cl9lagjwsl3x1g/68_68_140cd750bba9870f18aada2478b24840a/Botinki-takticheskie-nizkie-Olive.jpg",
+          "path": null,
+          "ok": false
+        }
+      ],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.splav.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_trekking",
+      "tier": "Средний",
+      "slug": "boots-trek-thb-torres",
+      "url": "https://www.splav.ru/products/botinki-trekingovye-thb-torres-s-membr-cher/",
+      "http_status": 200,
+      "title": "Ботинки треккинговые THB Torres с мембраной черные",
+      "price_rub": 5100,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "www.splav.ru",
+      "group": "footwear_gloves",
+      "slot": "boots_trekking",
+      "tier": "Премиум",
+      "slug": "boots-trek-dolomite-tofana",
+      "url": "https://www.splav.ru/products/botinki-dlya-trekkinga-vysokie-kozh-6403-247920-dolomite-tofana-gtx-dark-brown/",
+      "http_status": 200,
+      "title": "Ботинки 247920 Dolomite Tofana GTX Dark Brown",
+      "price_rub": 20790,
+      "photos": [],
+      "photo_status": "нет фото"
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "hydration_carrier",
+      "slug": "chekhol-dlya-pitevoy-sistemy-molle",
+      "url": "https://sso-mil.ru/catalog/snaryazhenie/chekhol_dlya_pitevoy_sistemy_molle/",
+      "http_status": 200,
+      "title": "Чехол для питьевой системы MOLLE",
+      "color_selected": {
+        "code": "Spectre",
+        "name": "Спектр",
+        "price_rub_min": 2700,
+        "price_rub_max": 2700
+      },
+      "colors_available": [
+        {
+          "code": "Spectre",
+          "name": "Спектр",
+          "price_rub_min": 2700,
+          "price_rub_max": 2700
+        },
+        {
+          "code": "Spectre_SKWO",
+          "name": "Спектр СКВО",
+          "price_rub_min": 2700,
+          "price_rub_max": 2700
+        },
+        {
+          "code": "EMP",
+          "name": "ЕМР",
+          "price_rub_min": 2700,
+          "price_rub_max": 2700
+        },
+        {
+          "code": "150",
+          "name": "A-Tacs FG",
+          "price_rub_min": 2800,
+          "price_rub_max": 2800
+        },
+        {
+          "code": "Multicam_gk",
+          "name": "Multicam",
+          "price_rub_min": 2800,
+          "price_rub_max": 2800
+        }
+      ],
+      "price_rub": 2700,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/6ed/zj5zqhzcjcy0q71shogux8l2pzbphl3d/500_500_0619711fa078991f0a23d032687646b21/CHekhol_dlya_pitevoy_sistemy_MOLLE_Oliva._Kachanov_Anton._S_vatermarkoy_1.webp"
+      ],
+      "group": "sso_hydration",
+      "notes": "Чехол MOLLE на спину плитника/разгрузки под гидратор 2–3 л (доступен в расцветках Спектр и Спектр СКВО); сам резервуар-медуза докупается отдельно."
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "hydration_bladder",
+      "slug": "pitevaya-sistema-source-wxp-3l",
+      "url": "https://sso-mil.ru/catalog/pitevye_sistemy/pitevaya_sistema_source_wxp_storm_valve_hydration_system_3l/",
+      "http_status": 200,
+      "title": "Питьевая система Source WXP Storm Valve 3L (медуза)",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "price_rub_min": 3750,
+        "price_rub_max": 3750
+      },
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 3750,
+          "price_rub_max": 3750
+        },
+        {
+          "code": "Coyote",
+          "name": "Coyote",
+          "price_rub_min": 3750,
+          "price_rub_max": 3750
+        },
+        {
+          "code": "black",
+          "name": "Чёрный",
+          "price_rub_min": 3750,
+          "price_rub_max": 3750
+        }
+      ],
+      "price_rub": 3750,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/bf1/t8cr01jfz4xr16peeoyvj2o62arilau6/500_500_0619711fa078991f0a23d032687646b21/Pitevaya_sistema_WXP_3L_Oliva._S_vatermarkoy.webp"
+      ],
+      "group": "sso_hydration",
+      "notes": "Сам резервуар-медуза Source WXP 3 л со шлангом (94 см) и клапаном Storm Valve — вставляется в чехол MOLLE или штурмовой рюкзак MINIMAP/MAP/АДЛЕР/БОБР М."
+    },
+    {
+      "source": "sso-mil.ru",
+      "slot": "hydration_adapter",
+      "slug": "adapter-source-uta",
+      "url": "https://sso-mil.ru/catalog/pitevye_sistemy/adapter_source_uta/",
+      "http_status": 200,
+      "title": "Адаптер Source UTA (быстрая заправка гидратора)",
+      "color_selected": {
+        "code": "oliva",
+        "name": "Олива",
+        "price_rub_min": 2140,
+        "price_rub_max": 2140
+      },
+      "colors_available": [
+        {
+          "code": "oliva",
+          "name": "Олива",
+          "price_rub_min": 2140,
+          "price_rub_max": 2140
+        }
+      ],
+      "price_rub": 2140,
+      "photo_urls": [
+        "https://sso-mil.ru/upload/resize_cache/iblock/8e4/ndhdkjfafez072qjqso1zsu0373c2i01/500_500_0619711fa078991f0a23d032687646b21/Adapter_UTA._S_vatermarkoy_1.webp"
+      ],
+      "group": "sso_hydration",
+      "notes": "Адаптер для заправки гидратора Source через шланг из бутылки или крана без снятия чехла/рюкзака со спины."
+    }
+  ],
+  "note": "Фото ССО — образец пошива и силуэта; в конструкторе цвет на бойце всегда аутентичный ССО «Спектр»."
+}
