@@ -3,6 +3,8 @@ import { carrierIsSmersh } from '../data/molleZones';
 import { useKitStore } from '../store/useKitStore';
 import type { CarrierKind, HeadwearKind, UniformBase } from '../types';
 
+export type GearLayersSection = 'base' | 'details' | 'all';
+
 function OptionGrid<T extends string>({
   label,
   value,
@@ -34,7 +36,13 @@ function OptionGrid<T extends string>({
   );
 }
 
-export function GearLayers() {
+const SECTION_TITLE: Record<GearLayersSection, string> = {
+  base: 'Базовые слои',
+  details: 'Экипировка и детали',
+  all: 'Слои снаряжения',
+};
+
+function BaseGearLayers() {
   const kit = useKitStore((s) => s.kit);
   const catalog = useKitStore((s) => s.catalog);
   const setUniform = useKitStore((s) => s.setUniform);
@@ -42,36 +50,13 @@ export function GearLayers() {
   const setCarrier = useKitStore((s) => s.setCarrier);
   const setPlateSlug = useKitStore((s) => s.setPlateSlug);
   const setBeltSlug = useKitStore((s) => s.setBeltSlug);
-  const setGaiters = useKitStore((s) => s.setGaiters);
-  const setGoggles = useKitStore((s) => s.setGoggles);
-  const setGloves = useKitStore((s) => s.setGloves);
-  const setBoots = useKitStore((s) => s.setBoots);
-  const toggleOwned = useKitStore((s) => s.toggleOwned);
 
   const plates = bySlot(catalog, 'plate_carrier');
   const belts = bySlot(catalog, 'belt');
-  // 3 open + 3 closed (closed clear/smoke + mesh as closed-style)
-  const goggles = [
-    ...bySlot(catalog, 'goggles_open'),
-    ...bySlot(catalog, 'goggles_closed'),
-    ...bySlot(catalog, 'goggles_mesh'),
-  ];
-  const gloves = bySlot(catalog, 'gloves');
-  const boots = [
-    ...bySlot(catalog, 'boots_combat'),
-    ...bySlot(catalog, 'boots_trekking'),
-  ];
-  const gaitersItem = catalog.find((i) => i.slug === 'gamashi');
-  const gaitersHint = gaitersItem
-    ? `Защита голени · ${formatPrice(gaitersItem.price_rub)}`
-    : 'Защита голени · 3 400 ₽';
-
   const smersh = carrierIsSmersh(kit.carrier);
 
   return (
-    <section className="panel gear-panel">
-      <h2>Слои снаряжения</h2>
-
+    <>
       <OptionGrid<UniformBase>
         label="Форма"
         value={kit.uniform}
@@ -80,18 +65,6 @@ export function GearLayers() {
           { id: 'partizan', title: 'Партизан', hint: 'Костюм ССО' },
           { id: 'combat_shirt', title: 'Комбат рубашка', hint: '+ брюки' },
           { id: 'combat_jacket', title: 'Комбат куртка', hint: '+ брюки' },
-        ]}
-      />
-
-      <OptionGrid<HeadwearKind>
-        label="Голова"
-        value={kit.headwear}
-        onChange={setHeadwear}
-        options={[
-          { id: 'panama', title: 'Панама' },
-          { id: 'cap', title: 'Кепка' },
-          { id: 'helmet', title: 'Ops Core FAST' },
-          { id: 'none', title: 'Без' },
         ]}
       />
 
@@ -150,6 +123,48 @@ export function GearLayers() {
         </div>
       )}
 
+      <OptionGrid<HeadwearKind>
+        label="Голова"
+        value={kit.headwear}
+        onChange={setHeadwear}
+        options={[
+          { id: 'panama', title: 'Панама' },
+          { id: 'cap', title: 'Кепка' },
+          { id: 'helmet', title: 'Ops Core FAST' },
+          { id: 'none', title: 'Без' },
+        ]}
+      />
+    </>
+  );
+}
+
+function DetailGearLayers() {
+  const kit = useKitStore((s) => s.kit);
+  const catalog = useKitStore((s) => s.catalog);
+  const setGaiters = useKitStore((s) => s.setGaiters);
+  const setGoggles = useKitStore((s) => s.setGoggles);
+  const setGloves = useKitStore((s) => s.setGloves);
+  const setBoots = useKitStore((s) => s.setBoots);
+  const toggleOwned = useKitStore((s) => s.toggleOwned);
+
+  // 3 open + 3 closed (closed clear/smoke + mesh as closed-style)
+  const goggles = [
+    ...bySlot(catalog, 'goggles_open'),
+    ...bySlot(catalog, 'goggles_closed'),
+    ...bySlot(catalog, 'goggles_mesh'),
+  ];
+  const gloves = bySlot(catalog, 'gloves');
+  const boots = [
+    ...bySlot(catalog, 'boots_combat'),
+    ...bySlot(catalog, 'boots_trekking'),
+  ];
+  const gaitersItem = catalog.find((i) => i.slug === 'gamashi');
+  const gaitersHint = gaitersItem
+    ? `Защита голени · ${formatPrice(gaitersItem.price_rub)}`
+    : 'Защита голени · 3 400 ₽';
+
+  return (
+    <>
       <div className="gear-group">
         <h3>Гамаши</h3>
         <div className="option-grid">
@@ -239,6 +254,23 @@ export function GearLayers() {
           ))}
         </div>
       </div>
+    </>
+  );
+}
+
+export function GearLayers({
+  section = 'all',
+}: {
+  section?: GearLayersSection;
+}) {
+  const showBase = section === 'base' || section === 'all';
+  const showDetails = section === 'details' || section === 'all';
+
+  return (
+    <section className={'panel gear-panel gear-panel--' + section}>
+      <h2>{SECTION_TITLE[section]}</h2>
+      {showBase && <BaseGearLayers />}
+      {showDetails && <DetailGearLayers />}
     </section>
   );
 }

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { formatPrice, mollePlaceable } from '../data/catalog';
 import {
   SYSTEM_META,
@@ -571,6 +571,24 @@ export function MolleSchematic() {
   const switchToMolleSystem = useKitStore((s) => s.switchToMolleSystem);
   const side = useKitStore((s) => s.side);
   const setSide = useKitStore((s) => s.setSide);
+  const [copyFeedback, setCopyFeedback] = useState(false);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  const handleCopyLayout = () => {
+    copyLayoutForCommander();
+    setCopyFeedback(true);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = setTimeout(() => {
+      setCopyFeedback(false);
+      copyTimerRef.current = null;
+    }, 2500);
+  };
 
   const systems = useMemo(
     () => availableSystems(kit.carrier),
@@ -633,13 +651,19 @@ export function MolleSchematic() {
           </button>
           <button
             type="button"
-            className="chip"
-            onClick={() => copyLayoutForCommander()}
+            className={'chip' + (copyFeedback ? ' is-copied' : '')}
+            onClick={handleCopyLayout}
           >
-            Для командира
+            {copyFeedback ? 'Скопировано ✓' : 'Скопировать раскладку'}
           </button>
         </div>
       </div>
+
+      {copyFeedback && (
+        <div className="copy-toast" role="status" aria-live="polite">
+          Раскладка скопирована — можно вставить в чат командиру
+        </div>
+      )}
 
       <div className="system-tabs" role="tablist">
         {systems.map((id) => (
