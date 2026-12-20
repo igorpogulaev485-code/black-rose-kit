@@ -8,6 +8,14 @@ import {
 import { VK_COMMANDER } from '../data/branches';
 import { useKitStore } from '../store/useKitStore';
 
+function storeHostname(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return 'магазин';
+  }
+}
+
 export function ShoppingList() {
   const kit = useKitStore((s) => s.kit);
   const catalog = useKitStore((s) => s.catalog);
@@ -22,9 +30,9 @@ export function ShoppingList() {
 
   return (
     <section className="panel shopping-panel">
-      <h2>4. Твой лист закупок</h2>
+      <h2>Твой лист закупок</h2>
       <p className="muted">
-        Цены с sso-mil.ru · синхрон с MOLLE и «Уже есть» (localStorage)
+        Актуальные цены магазинов · синхрон с MOLLE и «Уже есть»
       </p>
 
       <div className="shop-totals">
@@ -61,14 +69,21 @@ export function ShoppingList() {
                   />
                 </td>
                 <td>
-                  <div className="shop-title">{r.title}</div>
+                  <div className="shop-title">
+                    {r.title}
+                    {r.qty > 1 && (
+                      <span className="shop-qty" aria-label={`Количество ${r.qty}`}>
+                        ×{r.qty}
+                      </span>
+                    )}
+                  </div>
                   {r.note && <div className="shop-note">{r.note}</div>}
                 </td>
                 <td className="nowrap">{SLOT_LABELS[r.slot] ?? r.slot}</td>
-                <td className="nowrap">{formatPrice(r.price)}</td>
+                <td className="nowrap">{formatPrice(r.price * r.qty)}</td>
                 <td>
                   <a href={r.url} target="_blank" rel="noreferrer">
-                    sso-mil.ru
+                    {storeHostname(r.url)}
                   </a>
                 </td>
               </tr>

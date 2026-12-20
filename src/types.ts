@@ -108,5 +108,6 @@ export interface ShoppingRow {
   price: number;
   url: string;
   owned: boolean;
+  qty: number;
   note?: string;
 }

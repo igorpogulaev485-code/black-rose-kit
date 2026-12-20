@@ -16,10 +16,13 @@ export default function App() {
 
   useEffect(() => {
     setTheme(theme);
+  }, [setTheme, theme]);
+
+  useEffect(() => {
     void Promise.all([loadCatalog(), loadPouchMeta()]).then(([items, meta]) =>
       setCatalog(items, meta),
     );
-  }, [setCatalog, setTheme, theme]);
+  }, [setCatalog]);
 
   return (
     <div className="app-shell">
@@ -41,7 +44,7 @@ export default function App() {
         )}
       </main>
       <footer className="app-footer">
-        <p>ФСК «Black Rose» · статика · sso-mil.ru · изолировано от Creed20</p>
+        <p>ФСК «Black Rose» · Конфигуратор снаряжения</p>
       </footer>
     </div>
   );
