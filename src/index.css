@@ -378,6 +378,19 @@ p {
   font-weight: 700;
 }
 
+.btn-cta {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--rose) 55%, var(--panel-border));
+  color: var(--rose);
+  padding: 0.48rem 0.8rem;
+  font-weight: 700;
+}
+
+.btn-cta:hover {
+  background: color-mix(in srgb, var(--rose) 12%, transparent);
+  border-color: var(--rose);
+}
+
 /* —— City bar —— */
 .city-bar {
   display: grid;
@@ -425,10 +438,11 @@ p {
   opacity: 0.5;
 }
 
-.city-olive {
-  margin: 0;
-  font-size: 0.75rem;
-  line-height: 1.35;
+.olive-note {
+  margin: 0.65rem 0 0.85rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--muted);
 }
 
 /* —— Preset pills —— */
@@ -499,7 +513,7 @@ p {
 .fighter-stage {
   position: relative;
   width: min(100%, 400px);
-  margin: 0.35rem auto 0;
+  margin: 0.15rem auto 0;
   aspect-ratio: 864 / 1152;
   border-radius: 16px;
   border: 1px solid var(--panel-border);
@@ -558,25 +572,22 @@ p {
   }
 }
 
-.gear-color-block {
-  margin: 0.45rem 0 0.55rem;
+.fighter-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0.15rem 0 0.2rem;
 }
 
-.gear-color-label {
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 0.3rem;
+.fighter-controls-row .seg-toggle {
+  flex: 0 1 auto;
+  min-width: 0;
 }
 
 .gear-color-toggle {
-  width: 100%;
-}
-
-.gear-color-hint {
-  margin: 0.35rem 0 0;
+  width: auto;
 }
 
 .fighter-stack {
@@ -1614,6 +1625,12 @@ p {
   margin-bottom: 0.4rem;
 }
 
+.gear-subcaption {
+  margin: -0.15rem 0 0.45rem;
+  font-size: 0.74rem;
+  line-height: 1.3;
+}
+
 .option-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1651,6 +1668,11 @@ p {
 
 .option-card strong {
   font-size: 0.84rem;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .option-card span {
@@ -1704,6 +1726,24 @@ p {
 }
 
 /* —— Shopping —— */
+.shop-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.35rem;
+}
+
+.shop-head h2 {
+  margin: 0 0 0.25rem;
+}
+
+.shop-head .muted {
+  margin: 0;
+  max-width: 36ch;
+}
+
 .shop-totals {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1941,11 +1981,6 @@ p {
     line-height: 1.25;
   }
 
-  .city-olive {
-    font-size: 0.68rem;
-    line-height: 1.25;
-  }
-
   .hero-panel {
     padding: 0.45rem 0.7rem 0.65rem;
   }
@@ -1976,23 +2011,18 @@ p {
     line-height: 1.3;
   }
 
-  .gear-color-block {
-    margin: 0.2rem 0 0.3rem;
+  .fighter-controls-row {
+    margin: 0.1rem 0 0.15rem;
+    gap: 0.3rem;
   }
 
-  .gear-color-label {
-    margin-bottom: 0.15rem;
-    font-size: 0.7rem;
-  }
-
-  .gear-color-hint {
-    margin: 0.2rem 0 0;
-    line-height: 1.25;
+  .fighter-controls-row .seg-toggle {
+    font-size: 0.78rem;
   }
 
   .side-toggle.compact {
     max-width: 100%;
-    margin: 0.15rem 0 0.2rem;
+    margin: 0;
   }
 
   .fighter-stage {

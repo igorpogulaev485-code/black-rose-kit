@@ -178,7 +178,7 @@ export const HEADWEAR_LABEL: Record<HeadwearKind, string> = {
   panama: 'Панама',
   cap: 'Кепка',
   helmet: 'Шлем',
-  none: 'Без головного убора',
+  none: 'Без убора',
 };
 
 export const UNIFORM_LABEL: Record<UniformBase, string> = {
@@ -189,8 +189,8 @@ export const UNIFORM_LABEL: Record<UniformBase, string> = {
 
 export const CARRIER_LABEL: Record<CarrierKind, string> = {
   smersh: 'СМЕРШ АК',
-  plate_belt: 'Плейт + пояс',
-  plate: 'Плейт',
+  plate_belt: 'Плитник + пояс',
+  plate: 'Плитник',
   belt: 'Пояс',
   none: 'Без носителя',
 };

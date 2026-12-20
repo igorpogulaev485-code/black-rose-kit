@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   buildShoppingList,
   formatPrice,
@@ -7,6 +7,7 @@ import {
 } from '../data/catalog';
 import { VK_COMMANDER } from '../data/branches';
 import { useKitStore } from '../store/useKitStore';
+import type { ShoppingRow } from '../types';
 
 function storeHostname(url: string): string {
   try {
@@ -16,10 +17,38 @@ function storeHostname(url: string): string {
   }
 }
 
+function formatShoppingPlainText(
+  rows: ShoppingRow[],
+  totalAll: number,
+  totalNeed: number,
+): string {
+  const lines: string[] = [
+    'ФСК «Black Rose» — лист закупок',
+    '',
+  ];
+
+  for (const r of rows) {
+    const owned = r.owned ? ' [уже есть]' : '';
+    const qty = r.qty > 1 ? ` ×${r.qty}` : '';
+    const price = formatPrice(r.price * r.qty);
+    const slot = SLOT_LABELS[r.slot] ?? r.slot;
+    lines.push(`• ${r.title}${qty} — ${price}${owned}`);
+    lines.push(`  ${slot} · ${r.url}`);
+    if (r.note) lines.push(`  ${r.note}`);
+  }
+
+  lines.push('');
+  lines.push(`Весь комплект: ${formatPrice(totalAll)}`);
+  lines.push(`Нужно докупить: ${formatPrice(totalNeed)}`);
+  return lines.join('\n');
+}
+
 export function ShoppingList() {
   const kit = useKitStore((s) => s.kit);
   const catalog = useKitStore((s) => s.catalog);
   const toggleOwned = useKitStore((s) => s.toggleOwned);
+  const [copyFeedback, setCopyFeedback] = useState(false);
+  const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const rows = useMemo(
     () => buildShoppingList(catalog, kit),
@@ -28,12 +57,59 @@ export function ShoppingList() {
   const totalAll = shoppingTotal(rows, false);
   const totalNeed = shoppingTotal(rows, true);
 
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  const handleCopyList = async () => {
+    const text = formatShoppingPlainText(rows, totalAll, totalNeed);
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+    setCopyFeedback(true);
+    if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = setTimeout(() => {
+      setCopyFeedback(false);
+      copyTimerRef.current = null;
+    }, 2500);
+  };
+
   return (
     <section className="panel shopping-panel">
-      <h2>Твой лист закупок</h2>
-      <p className="muted">
-        Актуальные цены магазинов · синхрон с MOLLE и «Уже есть»
-      </p>
+      <div className="shop-head">
+        <div>
+          <h2>Твой лист закупок</h2>
+          <p className="muted">
+            Цены магазинов · пересчитывается автоматически по выбранному
+            комплекту
+          </p>
+        </div>
+        <button
+          type="button"
+          className={'chip' + (copyFeedback ? ' is-copied' : '')}
+          onClick={() => void handleCopyList()}
+        >
+          {copyFeedback ? 'Скопировано ✓' : 'Скопировать список'}
+        </button>
+      </div>
+
+      {copyFeedback && (
+        <div className="copy-toast" role="status" aria-live="polite">
+          Список закупок скопирован
+        </div>
+      )}
 
       <div className="shop-totals">
         <div>

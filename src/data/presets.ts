@@ -48,7 +48,7 @@ export const PRESETS: PresetDef[] = [
   {
     id: 'cqb_full',
     title: 'CQB — полный',
-    subtitle: 'Комбат куртка + плейт + пояс + шлем · MOLLE заполнен',
+    subtitle: 'Комбат куртка + плитник + пояс + шлем · MOLLE заполнен',
     uniform: 'combat_jacket',
     headwear: 'helmet',
     carrier: 'plate_belt',
@@ -78,7 +78,7 @@ export const PRESETS: PresetDef[] = [
   {
     id: 'from_scratch',
     title: 'Собрать с нуля',
-    subtitle: 'Партизан + голый плейт + голый пояс · 0 подсумков',
+    subtitle: 'Партизан + голый плитник + голый пояс · 0 подсумков',
     uniform: 'partizan',
     headwear: 'helmet',
     carrier: 'plate_belt',

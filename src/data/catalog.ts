@@ -92,7 +92,7 @@ export function buildShoppingList(
   };
 
   // Priority: goggles first, then uniform
-  push(kit.gogglesSlug, 'Приоритет: очки + отстрел');
+  push(kit.gogglesSlug, 'Защитные очки · обязательный отстрел');
 
   if (kit.uniform === 'partizan') push('kostyum-partizan', 'Форма команды');
   if (kit.uniform === 'combat_shirt') {
@@ -156,14 +156,14 @@ export const SLOT_LABELS: Record<string, string> = {
   goggles_closed: 'Очки (закрытые)',
   goggles_open: 'Очки (открытые)',
   goggles_mesh: 'Очки (сетка)',
-  plate_carrier: 'Плейт-носитель',
+  plate_carrier: 'Плитник',
   belt: 'Пояс',
   rig_set: 'РПС',
   harness: 'Лямки',
   gaiters: 'Гамаши',
   gloves: 'Перчатки',
   boots_combat: 'Ботинки боевые',
-  boots_trekking: 'Ботинки трек',
+  boots_trekking: 'Треккинговые',
   radio: 'Рация',
   headset: 'Гарнитура',
   headset_active: 'Активные наушники',
@@ -171,12 +171,12 @@ export const SLOT_LABELS: Record<string, string> = {
   ptt: 'Тангента',
   pouch_ak_open: 'Подсумок АК (открытый)',
   pouch_ak_closed: 'Подсумок АК (закрытый)',
-  pouch_admin: 'Админ',
+  pouch_admin: 'Административный',
   pouch_med: 'Аптечка',
-  pouch_utility: 'Утилита',
+  pouch_utility: 'Утилитарный',
   pouch_grenade: 'Граната',
-  pouch_dump: 'Сброс',
-  pouch_buttpack: 'СПП',
+  pouch_dump: 'Сброс магазинов',
+  pouch_buttpack: 'Сухарная сумка',
   pouch_combo: 'Комбо',
   pouch_pkm: 'ПКМ',
   holster: 'Кобура',
