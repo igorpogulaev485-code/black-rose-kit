@@ -427,6 +427,10 @@ p {
   z-index: 2;
 }
 
+.studio-render.studio-gaiters-overlay {
+  z-index: 3;
+}
+
 @keyframes studio-crossfade {
   to {
     opacity: 1;

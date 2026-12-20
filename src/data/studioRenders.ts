@@ -84,6 +84,20 @@ export function headwearOverlayUrl(
   return assetUrl(`renders/headwear/head_${kit}_${key}_${side}.png`);
 }
 
+/**
+ * RGBA gaiters overlay stacked on the studio base render.
+ * Filenames collapse combat_shirt / combat_jacket → `combat`.
+ */
+export function getGaitersOverlayUrl(
+  uniform: UniformBase,
+  gearColor: GearColor,
+  side: ViewSide,
+): string {
+  const kit = uniform === 'partizan' ? 'partizan' : 'combat';
+  const color = gearColor === 'olive' ? 'olive' : 'spektr';
+  return assetUrl(`renders/gaiters/gaiters_${kit}_${color}_${side}.png`);
+}
+
 export const GEAR_COLOR_LABEL: Record<GearColor, string> = {
   spektr: 'Спектр',
   olive: 'Олива',
