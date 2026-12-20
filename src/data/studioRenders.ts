@@ -122,6 +122,27 @@ export function getGogglesOverlayUrl(
   return assetUrl(`renders/goggles/goggles_${variant}_front.png`);
 }
 
+/** Catalog slug → gloves overlay filename stem (`gloves_<stem>_{front|back}.png`). */
+const GLOVES_OVERLAY_BY_SLUG: Record<string, string> = {
+  'gloves-olive-knuckle': 'gloves_olive_knuckle',
+  'gloves-force-time': 'gloves_force_time',
+  'gloves-mechanix-fastfit': 'gloves_mechanix_fastfit',
+};
+
+/**
+ * RGBA gloves overlay for the selected catalog slug.
+ * Front and back; returns null when no gloves are selected or slug is unknown.
+ */
+export function getGlovesOverlayUrl(
+  glovesSlug: string | null | undefined,
+  side: 'front' | 'back',
+): string | null {
+  if (!glovesSlug) return null;
+  const stem = GLOVES_OVERLAY_BY_SLUG[glovesSlug];
+  if (!stem) return null;
+  return assetUrl(`renders/gloves/${stem}_${side}.png`);
+}
+
 export const GEAR_COLOR_LABEL: Record<GearColor, string> = {
   spektr: 'Спектр',
   olive: 'Олива',

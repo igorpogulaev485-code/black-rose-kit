@@ -423,8 +423,12 @@ p {
   animation: studio-crossfade 0.18s ease forwards;
 }
 
-/* Stack: base < gaiters < headwear < goggles */
+/* Stack: base < gaiters ≈ gloves < headwear < goggles */
 .studio-render.studio-gaiters-overlay {
+  z-index: 2;
+}
+
+.studio-render.studio-gloves-overlay {
   z-index: 2;
 }
 
