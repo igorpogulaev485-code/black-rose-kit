@@ -1,6 +1,6 @@
 {
   "fetched": "2026-12-19",
-  "count": 75,
+  "count": 77,
   "items": [
     {
       "source": "sso-mil.ru",
@@ -1999,6 +1999,19 @@
       "photo_status": "ok"
     },
     {
+      "source": "airsoft66.ru",
+      "slot": "goggles_open",
+      "slug": "ochki-pmx-g-4630s-yellow",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/",
+      "http_status": 200,
+      "title": "Очки стрелковые PMX Recon жёлтая линза",
+      "price_rub": 950,
+      "photo_urls": [],
+      "group": "shop_extra",
+      "photos": [],
+      "photo_status": "ok"
+    },
+    {
       "source": "www.airsoft66.ru",
       "slot": "goggles_closed",
       "slug": "ochki-amparo-premium-dual",
@@ -2023,6 +2036,19 @@
           "ok": true
         }
       ],
+      "photo_status": "ok"
+    },
+    {
+      "source": "airsoft66.ru",
+      "slot": "goggles_closed",
+      "slug": "ochki-tactical-closed-smoke",
+      "url": "https://www.airsoft66.ru/catalog/sredstva_zashchity/ochki_zashchitnye/",
+      "http_status": 200,
+      "title": "Очки тактические закрытые (тёмная линза)",
+      "price_rub": 2950,
+      "photo_urls": [],
+      "group": "shop_extra",
+      "photos": [],
       "photo_status": "ok"
     },
     {

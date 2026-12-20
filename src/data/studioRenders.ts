@@ -98,6 +98,30 @@ export function getGaitersOverlayUrl(
   return assetUrl(`renders/gaiters/gaiters_${kit}_${color}_${side}.png`);
 }
 
+/** Catalog slug → goggles overlay filename stem (`goggles_<stem>_front.png`). */
+const GOGGLES_OVERLAY_BY_SLUG: Record<string, string> = {
+  'ochki-pmx-g-4610st': 'open_clear',
+  'ochki-pmx-g-4680s-smoke': 'open_smoke',
+  'ochki-pmx-g-4630s-yellow': 'open_yellow',
+  'ochki-amparo-premium-dual': 'closed_clear',
+  'ochki-tactical-closed-smoke': 'closed_smoke',
+  'ochki-pmx-gb27wmd-setka': 'closed_mesh',
+};
+
+/**
+ * RGBA goggles overlay for the selected catalog slug.
+ * Front-only; returns null for back view or missing selection.
+ * Unknown slugs fall back to open clear so the stage stays coherent.
+ */
+export function getGogglesOverlayUrl(
+  gogglesSlug: string | null | undefined,
+  side: 'front' | 'back',
+): string | null {
+  if (side === 'back' || !gogglesSlug) return null;
+  const variant = GOGGLES_OVERLAY_BY_SLUG[gogglesSlug] ?? 'open_clear';
+  return assetUrl(`renders/goggles/goggles_${variant}_front.png`);
+}
+
 export const GEAR_COLOR_LABEL: Record<GearColor, string> = {
   spektr: 'Спектр',
   olive: 'Олива',
