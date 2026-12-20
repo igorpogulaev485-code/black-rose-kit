@@ -6,18 +6,22 @@ import type {
   UniformBase,
   ViewSide,
 } from '../types';
-import { carrierIsSmersh } from './molleZones';
 
 export type StudioKitKind = 'forest' | 'cqb';
 
-/** Map current kit carrier → forest (СМЕРШ) vs CQB (plate/belt) kit family. */
+/**
+ * Head geometry family for overlays:
+ * - plate / plate_belt bases bake in FAST helmet → cqb
+ * - smersh / belt / none bases bake in panama → forest
+ */
 export function studioKitKind(carrier: CarrierKind): StudioKitKind {
-  return carrierIsSmersh(carrier) ? 'forest' : 'cqb';
+  return carrier === 'plate' || carrier === 'plate_belt' ? 'cqb' : 'forest';
 }
 
 /**
  * Studio base fighter PNG for the current uniform × carrier × color × side.
- * 3 uniforms × 2 carrier families × 2 colors × 2 sides = 24 base renders.
+ * 3 uniforms × 5 carriers (none skips color) with legacy filename aliases
+ * for partizan/smersh and combat_jacket/plate_belt.
  */
 export function studioRenderUrl(
   carrier: CarrierKind,
@@ -27,33 +31,37 @@ export function studioRenderUrl(
 ): string {
   const color = gearColor === 'olive' ? 'olive' : 'spektr';
 
-  if (carrierIsSmersh(carrier)) {
-    if (uniform === 'combat_shirt') {
-      return assetUrl(`renders/combat_shirt_smersh_${color}_${side}.png`);
-    }
-    if (uniform === 'combat_jacket') {
-      return assetUrl(`renders/combat_jacket_smersh_${color}_${side}.png`);
-    }
-    // partizan → legacy Лес СМЕРШ bases
-    return assetUrl(`renders/les_smersh_${color}_${side}.png`);
+  if (carrier === 'none') {
+    return assetUrl(`renders/${uniform}_none_${side}.png`);
   }
 
-  // CQB / plate_belt / plate / belt / none
-  if (uniform === 'combat_shirt') {
-    return assetUrl(`renders/combat_shirt_plate_belt_${color}_${side}.png`);
+  if (carrier === 'smersh') {
+    if (uniform === 'partizan') {
+      return assetUrl(`renders/les_smersh_${color}_${side}.png`);
+    }
+    return assetUrl(`renders/${uniform}_smersh_${color}_${side}.png`);
   }
-  if (uniform === 'partizan') {
-    return assetUrl(`renders/partizan_plate_belt_${color}_${side}.png`);
+
+  if (carrier === 'plate_belt') {
+    if (uniform === 'combat_jacket') {
+      return assetUrl(`renders/cqb_plate_belt_${color}_${side}.png`);
+    }
+    return assetUrl(`renders/${uniform}_plate_belt_${color}_${side}.png`);
   }
-  // combat_jacket → legacy CQB plate+belt bases
-  return assetUrl(`renders/cqb_plate_belt_${color}_${side}.png`);
+
+  if (carrier === 'plate') {
+    return assetUrl(`renders/${uniform}_plate_${color}_${side}.png`);
+  }
+
+  // belt
+  return assetUrl(`renders/${uniform}_belt_${color}_${side}.png`);
 }
 
 /**
  * RGBA headwear overlay stacked on the studio base render.
- * Kit family follows carrier only (uniform does not change overlay paths):
- * - Forest (СМЕРШ) base → panama is baked in
- * - CQB (plate/belt) base → helmet is baked in (cover follows gearColor)
+ * Geometry follows carrier (not uniform):
+ * - plate_belt / plate → FAST helmet baked in (cqb heads)
+ * - smersh / belt / none → panama baked in (forest heads)
  */
 export function headwearOverlayUrl(
   carrier: CarrierKind,
@@ -92,6 +100,14 @@ export const UNIFORM_LABEL: Record<UniformBase, string> = {
   partizan: 'Партизан',
   combat_shirt: 'Комбат рубашка',
   combat_jacket: 'Комбат куртка',
+};
+
+export const CARRIER_LABEL: Record<CarrierKind, string> = {
+  smersh: 'СМЕРШ АК',
+  plate_belt: 'Плейт + пояс',
+  plate: 'Плейт',
+  belt: 'Пояс',
+  none: 'Без носителя',
 };
 
 export const STUDIO_STAGE_BG = '#10120f';
