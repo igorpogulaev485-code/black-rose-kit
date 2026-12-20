@@ -423,6 +423,10 @@ p {
   animation: studio-crossfade 0.18s ease forwards;
 }
 
+.studio-render.studio-headwear-overlay {
+  z-index: 2;
+}
+
 @keyframes studio-crossfade {
   to {
     opacity: 1;
