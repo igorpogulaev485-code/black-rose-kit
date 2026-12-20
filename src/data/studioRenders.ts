@@ -1,32 +1,59 @@
 import { assetUrl } from '../lib/assetUrl';
-import type { CarrierKind, GearColor, HeadwearKind, ViewSide } from '../types';
+import type {
+  CarrierKind,
+  GearColor,
+  HeadwearKind,
+  UniformBase,
+  ViewSide,
+} from '../types';
 import { carrierIsSmersh } from './molleZones';
 
 export type StudioKitKind = 'forest' | 'cqb';
 
-/** Map current kit carrier → which of the 8 studio renders to show. */
+/** Map current kit carrier → forest (СМЕРШ) vs CQB (plate/belt) kit family. */
 export function studioKitKind(carrier: CarrierKind): StudioKitKind {
   return carrierIsSmersh(carrier) ? 'forest' : 'cqb';
 }
 
+/**
+ * Studio base fighter PNG for the current uniform × carrier × color × side.
+ * 3 uniforms × 2 carrier families × 2 colors × 2 sides = 24 base renders.
+ */
 export function studioRenderUrl(
   carrier: CarrierKind,
+  uniform: UniformBase,
   side: ViewSide,
   gearColor: GearColor,
 ): string {
-  const kit = studioKitKind(carrier);
   const color = gearColor === 'olive' ? 'olive' : 'spektr';
-  if (kit === 'forest') {
+
+  if (carrierIsSmersh(carrier)) {
+    if (uniform === 'combat_shirt') {
+      return assetUrl(`renders/combat_shirt_smersh_${color}_${side}.png`);
+    }
+    if (uniform === 'combat_jacket') {
+      return assetUrl(`renders/combat_jacket_smersh_${color}_${side}.png`);
+    }
+    // partizan → legacy Лес СМЕРШ bases
     return assetUrl(`renders/les_smersh_${color}_${side}.png`);
   }
+
+  // CQB / plate_belt / plate / belt / none
+  if (uniform === 'combat_shirt') {
+    return assetUrl(`renders/combat_shirt_plate_belt_${color}_${side}.png`);
+  }
+  if (uniform === 'partizan') {
+    return assetUrl(`renders/partizan_plate_belt_${color}_${side}.png`);
+  }
+  // combat_jacket → legacy CQB plate+belt bases
   return assetUrl(`renders/cqb_plate_belt_${color}_${side}.png`);
 }
 
 /**
  * RGBA headwear overlay stacked on the studio base render.
- * Returns null when the base already wears that headwear natively:
- * - Forest (СМЕРШ) base → panama
- * - CQB (plate/belt) base → helmet (cover follows gearColor)
+ * Kit family follows carrier only (uniform does not change overlay paths):
+ * - Forest (СМЕРШ) base → panama is baked in
+ * - CQB (plate/belt) base → helmet is baked in (cover follows gearColor)
  */
 export function headwearOverlayUrl(
   carrier: CarrierKind,
@@ -59,6 +86,12 @@ export const HEADWEAR_LABEL: Record<HeadwearKind, string> = {
   cap: 'Кепка',
   helmet: 'Шлем',
   none: 'Без головного убора',
+};
+
+export const UNIFORM_LABEL: Record<UniformBase, string> = {
+  partizan: 'Партизан',
+  combat_shirt: 'Комбат рубашка',
+  combat_jacket: 'Комбат куртка',
 };
 
 export const STUDIO_STAGE_BG = '#10120f';
