@@ -3,15 +3,55 @@ import { assetUrl } from './lib/assetUrl';
 
 type ThemeMode = 'dark' | 'light';
 type ViewSide = 'front' | 'back';
+type ShoeColor = 'gray' | 'black' | 'olive';
 
 const THEME_KEY = 'br-kit-wolf-grey-theme';
 const OWNED_KEY = 'br-kit-wolf-grey-owned';
-
-const FRONT_SRC = assetUrl('renders/wolf-grey-rg/wolf_grey_rg_front.png');
-const BACK_SRC = assetUrl('renders/wolf-grey-rg/wolf_grey_rg_back.png');
+const SHOES_KEY = 'br-kit-wolf-grey-shoes';
 
 const WOLF_GREY = '#6E7378';
 const RANGER_GREEN = '#5A6347';
+const SHOE_BLACK = '#1F2124';
+
+interface ShoeOption {
+  id: ShoeColor;
+  label: string;
+  swatch: string;
+  note: string;
+  frontSrc: string;
+  backSrc: string;
+}
+
+const SHOE_OPTIONS: ShoeOption[] = [
+  {
+    id: 'gray',
+    label: 'Серая',
+    swatch: WOLF_GREY,
+    note: 'серые треккинговые кроссовки (или серые с чёрной подошвой)',
+    frontSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_front.png'),
+    backSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_back.png'),
+  },
+  {
+    id: 'black',
+    label: 'Чёрная',
+    swatch: SHOE_BLACK,
+    note: 'чёрные треккинговые кроссовки',
+    frontSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_front_black_shoes.png'),
+    backSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_back_black_shoes.png'),
+  },
+  {
+    id: 'olive',
+    label: 'Олива',
+    swatch: RANGER_GREEN,
+    note: 'оливковые (Ranger Green) треккинговые кроссовки',
+    frontSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_front_olive_shoes.png'),
+    backSrc: assetUrl('renders/wolf-grey-rg/wolf_grey_rg_back_olive_shoes.png'),
+  },
+];
+
+const SHOE_BY_ID = Object.fromEntries(
+  SHOE_OPTIONS.map((opt) => [opt.id, opt]),
+) as Record<ShoeColor, ShoeOption>;
 
 interface KitItem {
   id: string;
@@ -107,7 +147,21 @@ function readOwned(): Record<string, boolean> {
   }
 }
 
-function formatKitPlainText(owned: Record<string, boolean>): string {
+function readShoes(): ShoeColor {
+  try {
+    const raw = localStorage.getItem(SHOES_KEY);
+    if (raw === 'gray' || raw === 'black' || raw === 'olive') return raw;
+  } catch {
+    /* ignore */
+  }
+  return 'gray';
+}
+
+function formatKitPlainText(
+  owned: Record<string, boolean>,
+  shoes: ShoeColor,
+): string {
+  const shoeNote = SHOE_BY_ID[shoes].note;
   const lines: string[] = [
     'ФСК «Black Rose» — Wolf Grey + Олива (превью)',
     '',
@@ -116,8 +170,9 @@ function formatKitPlainText(owned: Record<string, boolean>): string {
   for (const block of KIT_BLOCKS) {
     lines.push(block.title);
     for (const item of block.items) {
+      const note = item.id === 'boots' ? shoeNote : item.note;
       const mark = owned[item.id] ? ' [уже есть]' : '';
-      lines.push(`• ${item.title} — ${item.note}${mark}`);
+      lines.push(`• ${item.title} — ${note}${mark}`);
       if (item.ozonUrl) lines.push(`  ${item.ozonUrl}`);
     }
     lines.push('');
@@ -126,9 +181,54 @@ function formatKitPlainText(owned: Record<string, boolean>): string {
   return lines.join('\n').trimEnd();
 }
 
+function ShoeColorToggle({
+  value,
+  onChange,
+  compact = false,
+}: {
+  value: ShoeColor;
+  onChange: (next: ShoeColor) => void;
+  compact?: boolean;
+}) {
+  return (
+    <div
+      className={
+        'shoe-color-toggle' + (compact ? ' shoe-color-toggle--compact' : '')
+      }
+      role="group"
+      aria-label="Цвет обуви"
+    >
+      {!compact && <span className="shoe-color-label">Цвет обуви</span>}
+      <div className="shoe-swatch-row">
+        {SHOE_OPTIONS.map((opt) => {
+          const active = value === opt.id;
+          return (
+            <button
+              key={opt.id}
+              type="button"
+              className={'shoe-swatch-btn' + (active ? ' is-active' : '')}
+              onClick={() => onChange(opt.id)}
+              aria-pressed={active}
+              title={opt.label}
+            >
+              <span
+                className="shoe-swatch-chip"
+                style={{ background: opt.swatch }}
+                aria-hidden
+              />
+              <span className="shoe-swatch-text">{opt.label}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 export default function WolfGreyApp() {
   const [theme, setTheme] = useState<ThemeMode>(() => readTheme());
   const [side, setSide] = useState<ViewSide>('front');
+  const [shoes, setShoes] = useState<ShoeColor>(() => readShoes());
   const [owned, setOwned] = useState<Record<string, boolean>>(() => readOwned());
   const [copyFeedback, setCopyFeedback] = useState(false);
   const copyTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -151,6 +251,28 @@ export default function WolfGreyApp() {
   }, [owned]);
 
   useEffect(() => {
+    try {
+      localStorage.setItem(SHOES_KEY, shoes);
+    } catch {
+      /* ignore */
+    }
+  }, [shoes]);
+
+  useEffect(() => {
+    const urls = SHOE_OPTIONS.flatMap((opt) => [opt.frontSrc, opt.backSrc]);
+    const images = urls.map((src) => {
+      const img = new Image();
+      img.src = src;
+      return img;
+    });
+    return () => {
+      for (const img of images) {
+        img.src = '';
+      }
+    };
+  }, []);
+
+  useEffect(() => {
     return () => {
       if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
     };
@@ -161,7 +283,8 @@ export default function WolfGreyApp() {
     [owned],
   );
 
-  const renderSrc = side === 'front' ? FRONT_SRC : BACK_SRC;
+  const shoeOption = SHOE_BY_ID[shoes];
+  const renderSrc = side === 'front' ? shoeOption.frontSrc : shoeOption.backSrc;
 
   const toggleOwned = (id: string) => {
     setOwned((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -172,7 +295,7 @@ export default function WolfGreyApp() {
   };
 
   const handleCopyList = async () => {
-    const text = formatKitPlainText(owned);
+    const text = formatKitPlainText(owned, shoes);
     try {
       await navigator.clipboard.writeText(text);
     } catch {
@@ -234,7 +357,7 @@ export default function WolfGreyApp() {
                 Wolf Grey форма · снаряжение Ranger Green / Олива
               </p>
 
-              <div className="fighter-controls-row">
+              <div className="fighter-controls-row wolf-grey-controls">
                 <div className="seg-toggle side-toggle compact" role="tablist">
                   <button
                     type="button"
@@ -253,17 +376,18 @@ export default function WolfGreyApp() {
                     Со спины
                   </button>
                 </div>
+                <ShoeColorToggle value={shoes} onChange={setShoes} />
               </div>
 
               <div className="fighter-stage studio-stage">
                 <img
-                  key={side}
+                  key={`${shoes}-${side}`}
                   className="studio-render is-base"
                   src={renderSrc}
                   alt={
                     side === 'front'
-                      ? 'Комплект Wolf Grey + Олива, вид спереди'
-                      : 'Комплект Wolf Grey + Олива, вид со спины'
+                      ? `Комплект Wolf Grey + Олива, обувь ${shoeOption.label.toLowerCase()}, вид спереди`
+                      : `Комплект Wolf Grey + Олива, обувь ${shoeOption.label.toLowerCase()}, вид со спины`
                   }
                   width={864}
                   height={1152}
@@ -332,6 +456,8 @@ export default function WolfGreyApp() {
                     <ul className="wolf-kit-list">
                       {block.items.map((item) => {
                         const isOwned = Boolean(owned[item.id]);
+                        const note =
+                          item.id === 'boots' ? shoeOption.note : item.note;
                         return (
                           <li
                             key={item.id}
@@ -349,7 +475,14 @@ export default function WolfGreyApp() {
                             </label>
                             <div className="wolf-kit-item-body">
                               <strong>{item.title}</strong>
-                              <span className="muted">{item.note}</span>
+                              <span className="muted">{note}</span>
+                              {item.id === 'boots' && (
+                                <ShoeColorToggle
+                                  value={shoes}
+                                  onChange={setShoes}
+                                  compact
+                                />
+                              )}
                               {item.ozonUrl && (
                                 <a
                                   className="btn btn-secondary wolf-ozon"
