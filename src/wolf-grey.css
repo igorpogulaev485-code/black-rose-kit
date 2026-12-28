@@ -26,6 +26,87 @@
   margin-bottom: 0.15rem;
 }
 
+.wolf-grey-controls {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.45rem;
+}
+
+.shoe-color-toggle {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.shoe-color-label {
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.shoe-swatch-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.shoe-swatch-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 0;
+  border: 1.5px solid var(--panel-border);
+  background: var(--bg-2);
+  color: var(--text);
+  border-radius: 9px;
+  padding: 0.38rem 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.shoe-swatch-btn.is-active {
+  background: color-mix(in srgb, var(--olive) 22%, var(--bg-2));
+  border-color: var(--olive-hot);
+}
+
+.shoe-swatch-chip {
+  flex: 0 0 auto;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--text) 22%, transparent);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14);
+}
+
+.shoe-swatch-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shoe-color-toggle--compact {
+  margin-top: 0.35rem;
+}
+
+.shoe-color-toggle--compact .shoe-swatch-btn {
+  padding: 0.3rem 0.35rem;
+  font-size: 0.72rem;
+  border-radius: 8px;
+}
+
+.shoe-color-toggle--compact .shoe-swatch-chip {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
 .wolf-grey-workbench {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -175,5 +256,11 @@
 
   .wolf-grey-workbench {
     gap: 0.45rem;
+  }
+
+  .shoe-swatch-btn {
+    padding: 0.32rem 0.28rem;
+    font-size: 0.72rem;
+    gap: 0.28rem;
   }
 }
